@@ -1,1 +1,1 @@
-[Alvatali kodulehekülg](http://alvatal.ee) - [wiki](https://github.com/alvatal/alvatal/wiki)
+[Wiki pealeht](https://github.com/alvatal/alvatal/wiki) - [Alvatali kodulehekülg](http://alvatal.ee)
