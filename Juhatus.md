@@ -10,4 +10,4 @@ NB! Juhatuse liikmed on teadlikud (vähemalt) [MTÜS](https://www.riigiteataja.e
  * [§ 32. Juhatuse või muu organi liikme vastutus](https://www.riigiteataja.ee/akt/13278757?leiaKehtiv#para32)
  * [§ 35. Raamatupidamine](https://www.riigiteataja.ee/akt/13278757?leiaKehtiv#para35)
  * [§ 36. Majandusaasta aruanne](https://www.riigiteataja.ee/akt/13278757?leiaKehtiv#para36)
- * [§ 361. Majandusaasta aruande esitamata jätmine](https://www.riigiteataja.ee/akt/13278757?leiaKehtiv#para36b1)
+ * [§ 36<sup>1</sup>. Majandusaasta aruande esitamata jätmine](https://www.riigiteataja.ee/akt/13278757?leiaKehtiv#para36b1)
