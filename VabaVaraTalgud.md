@@ -3,21 +3,21 @@
 Talgute üldinfo ja ka registreerumine - http://alvatal.ee/private/
 
 Talgujuhid:
-Pärnu maakond
-Harju maakond
-Ida-Virumaa
-Tartumaa
-Lääne-Virumaa - Rakvere - Günter Kits
-Viljandimaa
-Raplamaa
-Võrumaa
-Saaremaa
-Jõgevamaa
-Järva maakond
-Valgamaa
-Põlvamaa
-Läänemaa
-Hiiumaa
+* Pärnu maakond
+* Harju maakond
+* Ida-Virumaa
+* Tartumaa
+* Lääne-Virumaa - Rakvere - Günter Kits
+* Viljandimaa
+* Raplamaa
+* Võrumaa
+* Saaremaa
+* Jõgevamaa
+* Järva maakond
+* Valgamaa
+* Põlvamaa
+* Läänemaa
+* Hiiumaa
 
 
 2014 aasta üritust vedas Edmund
