@@ -18,6 +18,7 @@ Talgujuhid:
 * Põlvamaa
 * Läänemaa
 * Hiiumaa
+
 Talgujuht registreerib talgud [teemeara.ee](http://teemeara.ee/talgujuhile) keskkonnas ja märgib märksõnaks vabavara - nii saab hiljem selle alusel välja filtreerida. Talguliik on hetkel "muud talgud".
 
 2014 aasta üritust vedas Edmund
