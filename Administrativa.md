@@ -1,1 +1,1 @@
-* [[Põhikiri]]
+* [[Uus põhikiri|Põhikiri]]
