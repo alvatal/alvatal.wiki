@@ -3,7 +3,7 @@
 ## [[VabaVaraTalgud]] (kes veab?)
  - mis on suures pildis olukord, mis on planeeritavad tegevused ?
 
-## [[VabaTarkvaraPäev]] - Edmund
+## [[VabaTarkvaraPäev]]
 
 
 ## Administratiivsed tegevused (Lauri?)
