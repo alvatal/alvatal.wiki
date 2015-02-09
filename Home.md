@@ -3,4 +3,4 @@
 NB! Loe, [[kuidas kasutada|KuidasKasutada]]!
 
 * [[Käimasolevad projektid|Projektid]]
-* [[Juhatus]]
+* [[Juhatus]] - ja muud administratiivküsimused
