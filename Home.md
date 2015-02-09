@@ -2,4 +2,4 @@
 
 NB! Loe, [[kuidas kasutada|KuidasKasutada]]!
 
-* [[Projektid]]
+* [[Käimasolevad projektid|Projektid]]
