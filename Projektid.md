@@ -1,6 +1,6 @@
 # Suuremad projektid
 
-## [[VabaVaraTalgud] (kes veab?)
+## [[VabaVaraTalgud]] (kes veab?)
  - mis on suures pildis olukord, mis on planeeritavad tegevused ?
 
 ## Administratiivsed tegevused (Lauri?)
