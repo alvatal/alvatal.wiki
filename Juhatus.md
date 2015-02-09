@@ -1,0 +1,13 @@
+# Alvatali juhatus
+
+NB! Juhatuse liikmed on teadlikud (vähemalt) [MTÜS](https://www.riigiteataja.ee/akt/13278757?leiaKehtiv) paragrahvidest:
+
+ * [§ 19. Üldkoosoleku pädevus](https://www.riigiteataja.ee/akt/13278757?leiaKehtiv#para19)
+ * [§ 26. Juhatus](https://www.riigiteataja.ee/akt/13278757?leiaKehtiv#para26)
+ * [§ 27. Juhatuse esindusõigus](https://www.riigiteataja.ee/akt/13278757?leiaKehtiv#para27)
+ * [§ 28. Juhatuse määramine ja pädevus](https://www.riigiteataja.ee/akt/13278757?leiaKehtiv#para28)
+ * [§ 29. Juhatuse otsus](https://www.riigiteataja.ee/akt/13278757?leiaKehtiv#para29)
+ * [§ 32. Juhatuse või muu organi liikme vastutus](https://www.riigiteataja.ee/akt/13278757?leiaKehtiv#para32)
+ * [§ 35. Raamatupidamine](https://www.riigiteataja.ee/akt/13278757?leiaKehtiv#para35)
+ * [§ 36. Majandusaasta aruanne](https://www.riigiteataja.ee/akt/13278757?leiaKehtiv#para36)
+ * [§ 361. Majandusaasta aruande esitamata jätmine](https://www.riigiteataja.ee/akt/13278757?leiaKehtiv#para36b1)
