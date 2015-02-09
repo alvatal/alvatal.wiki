@@ -1,6 +1,6 @@
 # Alvatali juhatus
 
-NB! Juhatuse liikmed on teadlikud (vähemalt) [MTÜS](https://www.riigiteataja.ee/akt/13278757?leiaKehtiv) paragrahvidest:
+NB! Juhatuse liikmed on teadlikud (vähemalt) järgmistest [MTÜS](https://www.riigiteataja.ee/akt/13278757?leiaKehtiv) paragrahvidest:
 
  * [§ 19. Üldkoosoleku pädevus](https://www.riigiteataja.ee/akt/13278757?leiaKehtiv#para19)
  * [§ 21. Üldkoosoleku läbiviimine](https://www.riigiteataja.ee/akt/13278757?leiaKehtiv#para21)
@@ -15,6 +15,10 @@ NB! Juhatuse liikmed on teadlikud (vähemalt) [MTÜS](https://www.riigiteataja.e
 
 
 ## Juhatuse liikmed ja rollid:
- - Juku
- - Kalle
- - 
+* Kalle Kebbinau
+* Edmund Laugasson
+* Laur Mõtus
+* Martin Paljak
+* Lauri Võsandi
+
+## Kontakt
