@@ -12,3 +12,9 @@ NB! Juhatuse liikmed on teadlikud (vähemalt) [MTÜS](https://www.riigiteataja.e
  * [§ 35. Raamatupidamine](https://www.riigiteataja.ee/akt/13278757?leiaKehtiv#para35)
  * [§ 36. Majandusaasta aruanne](https://www.riigiteataja.ee/akt/13278757?leiaKehtiv#para36)
  * [§ 36<sup>1</sup>. Majandusaasta aruande esitamata jätmine](https://www.riigiteataja.ee/akt/13278757?leiaKehtiv#para36b1)
+
+
+## Juhatuse liikmed ja rollid:
+ - Juku
+ - Kalle
+ - 
