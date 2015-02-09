@@ -1,3 +1,5 @@
 # Alvatali töödokumendid
 
-[[Kuidas Kasutada|KuidasKasutada]]
+NB! Loe, [[kuidas kasutada|KuidasKasutada]]!
+
+* [[Projektid]]
