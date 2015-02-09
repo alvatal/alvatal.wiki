@@ -1,7 +1,7 @@
 # Suuremad projektid
 
-## Vabavara talgud (kes veab?)
- - mis on olukord, mis on planeeritavad tegevused ?
+## [[VabaVaraTalgud] (kes veab?)
+ - mis on suures pildis olukord, mis on planeeritavad tegevused ?
 
 ## Administratiivsed tegevused (Lauri?)
  - uue juhatuse valimine
