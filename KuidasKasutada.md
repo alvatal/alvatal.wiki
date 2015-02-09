@@ -1,5 +1,7 @@
 # Näpunäited
 - ainult relevantne töödokumentatsioon
-- uus info ülemises osas
-- aegunud info kustutada / liigutada lehe alumisse osasse
-- esseed kirjutada eraldi
+- uus info lehe ülemises osas
+  - aegunud info kustutada / liigutada lehe alumisse osasse
+- tegevuste või kommentaaride puhul kirjuta nimi järgi (MartinP)
+- less is more
+  - esseed kirjutada eraldi
