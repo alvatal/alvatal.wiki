@@ -6,7 +6,7 @@
 ## [[VabaTarkvaraPäev]] (Edmund Laugasson)
  - 19 september 2015. Korraldus käib
 
-## Avalik info ja teavituskanalid (Lauri Võsandi)
+## [[Avalik info ja teavituskanalid|InfoOsakond]] (Lauri Võsandi)
  - Uus veeb üleval <http://alvatal.ee>
  - Vajalik osaline tõlkimine inglise keelde
 
