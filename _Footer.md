@@ -1,0 +1,1 @@
+[Alvatali kodulehekülg](http://alvatal.ee) - [wiki](https://github.com/alvatal/alvatal/wiki)
