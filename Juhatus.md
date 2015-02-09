@@ -3,6 +3,7 @@
 NB! Juhatuse liikmed on teadlikud (vähemalt) [MTÜS](https://www.riigiteataja.ee/akt/13278757?leiaKehtiv) paragrahvidest:
 
  * [§ 19. Üldkoosoleku pädevus](https://www.riigiteataja.ee/akt/13278757?leiaKehtiv#para19)
+ * [§ 21. Üldkoosoleku läbiviimine](https://www.riigiteataja.ee/akt/13278757?leiaKehtiv#para21)
  * [§ 26. Juhatus](https://www.riigiteataja.ee/akt/13278757?leiaKehtiv#para26)
  * [§ 27. Juhatuse esindusõigus](https://www.riigiteataja.ee/akt/13278757?leiaKehtiv#para27)
  * [§ 28. Juhatuse määramine ja pädevus](https://www.riigiteataja.ee/akt/13278757?leiaKehtiv#para28)
