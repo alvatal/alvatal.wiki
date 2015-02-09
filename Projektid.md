@@ -1,7 +1,7 @@
 # Olulisemad käimasolevad projektid
 
 ## [[VabaVaraTalgud]] (kes veab?)
- - kuna toimub ?
+ - kuna toimub (mai XX) ?
  - mis on suures pildis olukord, mis on planeeritavad tegevused ?
 
 
@@ -9,6 +9,9 @@
  - Uus veeb üleval <http://alvatal.ee>
  - Vajalik osaline tõlkimine inglise keelde
 
+## Strateegia (Kalle Kebbinau?)
+ - Põhikirjalised eesmärgid lahti kirjutada või konteksti panna
+ - Avalik sõnavõtt (koostöös [[InfoOsakond]])
 
 ## [[VabaTarkvaraPäev]] (Edmund Laugasson)
  - Ametlik päev 19 september 2015 (laupäev). Ürituse korraldus käib
