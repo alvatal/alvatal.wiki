@@ -5,7 +5,9 @@
 
 ## [[VabaTarkvaraPäev]] - Edmund
 Koht: Tallinna Ülikool (põhimõtteline nõusolek olemas, tahab veel korraldamist)
+
 Eelarve: MKM'i toetus, mida ei ole veel otsustatud
+
 Esinejad: vaadake varasemate aastate omi ja tehke ettepanekud
 
 Varasemad
