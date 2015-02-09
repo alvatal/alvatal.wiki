@@ -3,3 +3,4 @@
 NB! Loe, [[kuidas kasutada|KuidasKasutada]]!
 
 * [[Käimasolevad projektid|Projektid]]
+* [[Juhatus]]
