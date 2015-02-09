@@ -15,10 +15,10 @@ NB! Juhatuse liikmed on teadlikud (vähemalt) järgmistest [MTÜS](https://www.r
 
 
 ## Juhatuse liikmed ja rollid:
-* Kalle Kebbinau
-* Edmund Laugasson
-* Laur Mõtus
-* Martin Paljak
-* Lauri Võsandi
+* Kalle Kebbinau - 
+* Edmund Laugasson - @edmundlaugasson
+* Laur Mõtus - 
+* Martin Paljak - @martinpaljak
+* Lauri Võsandi - @v6sa
 
 ## Kontakt
