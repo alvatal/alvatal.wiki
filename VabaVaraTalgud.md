@@ -9,7 +9,7 @@ Talgujuhid:
 * Tartumaa
 * Lääne-Virumaa - Rakvere - Günter Kits
 * Viljandimaa
-* Raplamaa
+* Raplamaa - Rapla - Edmund Laugasson
 * Võrumaa
 * Saaremaa
 * Jõgevamaa
