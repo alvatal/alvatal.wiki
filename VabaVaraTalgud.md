@@ -1,6 +1,7 @@
-# Vabavara talgud 2015
-
-Talgute üldinfo ja ka registreerumine - http://alvatal.ee/private/
+# Vabavara talgud (Teeme Ära!) 2. mail 2015
+- <http://www.teemeara.ee/et>
+- Talgute üldinfo ja ka registreerumine - http://alvatal.ee/private/
+ - Q: kuidas see suhestub teemeara.ee lehel liitumisega ? (MartinP)
 
 Talgujuhid:
 * Pärnu maakond
