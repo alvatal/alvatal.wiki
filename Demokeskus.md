@@ -1,0 +1,2 @@
+- kirjeldada, mis on "lahendus"
+- võimalikud rahastamise kanalid
