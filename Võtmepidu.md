@@ -42,7 +42,7 @@ Võtmepeo korraldamisel kasutame Sassaman-Efficient sarnast meetodit.
 * korraldaja arvutab võtmerõnga ja nimekirja failide kohta md5 ja
   sha256 kontrollsummad;
 * korraldaja saadab %d.%m.%Y võtmerõnga ja nimekirja failid ning 
-  kontrollsummad iga osaleja primaarsele e-posti aadressile signeerituna
+  kontrollsummad iga osaleja primaarse UIDi e-posti aadressile signeerituna
   korraldaja võtmega ja kürpteerituna osaleja avaliku võtmega;
 
 * osaleja veendub saabunud kirja korrektsuses ja kontrollsummade õigsues;
@@ -104,5 +104,12 @@ Järeltöö/signeerimine
 * pärast signeerimist **EI LAE VÕTIT VÕTMESERVERISSE** vaid expordid
   signeeritud võtme ja saadad selle antud võtme primaarse UIDi e-posti
   aadressile;
-* E-kiri peab olema signeeritud osaleja poolt ja krütpeeritud võtme
+
+> Kui soovid võid kontrollida ka iga UIDi e-posti aadressi korrektsust 
+> eraldi, sel juhul pead signeerima iga UIDi eraldi ja saatma 
+> signeeritud võtme vastava e-posti aadressi peale. Kuna antud protsess 
+> on küllaltki aeganõudev, siis võid kasutada 
+> [PIUS](http://www.phildev.net/pius/) nimelist tarkvara;
+
+* e-kiri peab olema signeeritud osaleja poolt ja krütpeeritud võtme
   omaniku avaliku võtmega;
