@@ -4,9 +4,9 @@ KEYstonia @tln 2015
 Tekkis mõte korraldada pisike PGP võtmepidu (mitte full blown 
 kryptopidu).
 
-Kuupäev: ? (Kui sobib, siis läheb lukku, ise plaanin see aeg Linnas olla)
+Kuupäev: ?
 
-Kellaaeg: ? (mis kell võiks olla mõistlik, vast ikka pärastlõunane aeg?)
+Kellaaeg: ? (mis kell võiks olla mõistlik, vast ikka pärastlõunane aeg nt 13?)
 
 Koht: ITKs? (oleneb kuupäevast)
 
