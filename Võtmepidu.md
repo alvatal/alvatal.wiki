@@ -4,15 +4,11 @@ KEYstonia @tln 2015
 Tekkis mõte korraldada pisike PGP võtmepidu (mitte full blown 
 kryptopidu).
 
-Kuupäev: 21.02.2015? (Kui sobib, siis läheb lukku, ise plaanin see aeg Linnas olla)
+Kuupäev: ? (Kui sobib, siis läheb lukku, ise plaanin see aeg Linnas olla)
 
 Kellaaeg: ? (mis kell võiks olla mõistlik, vast ikka pärastlõunane aeg?)
 
-Koht: ITKs? (Võsa, ole hea täpsusta, kas antud kuupäeval ruumi saaks)
-
-Kuupäev ei ole kivisse raiutud, vabalt võib edasi ka lükata, sest 
-hetkel läheb ajaliselt suhteliselt kiireks.
-
+Koht: ITKs? (oleneb kuupäevast)
 
 Mingi teavituskirja laadne template:
 
@@ -20,11 +16,11 @@ Mingi teavituskirja laadne template:
 Head PGP võtmeomanikud
 ----------------------
 
-Laupäeval, 21. veebruaril 2015 kell XX:XX toimub Eesti Infotehnoloogia 
+Laupäeval, %d. %B %Y kell %H:%M toimub Eesti Infotehnoloogia 
 Kolledži ruumis XXX PGP võtmete signeerimispidu ehk võtmepidu.
 
 Vajalik on eelregistreerimine saates enda avalik võti e-posti 
-aadressile X hiljemalt kuupäevaks 19.02.2015.
+aadressile X hiljemalt kuupäevaks %d.%m.%Y.
 
 Ürituse korraldajaks on MTÜ Avatud Lähtekoodiga ja Vaba Tarkvara Liit 
 ja koordinaatoriks X.
@@ -38,14 +34,14 @@ Ettevalmistus
 
 Võtmepeo korraldamisel kasutame Sassaman-Efficient sarnast meetodit.
 
-* osaleja saadab enda avaliku võtme korraldajale hiljemalt 19.02.2015;
+* osaleja saadab enda avaliku võtme korraldajale hiljemalt %d.%m.%Y;
 
 * korraldaja koostab antud võtmetest võtmerõnga ja expordib selle;
 * korraldaja koostab iga osaleja võtme IDst, primaarsest UIDist ja võtme
   sõrmejäljest nimekirja;
 * korraldaja arvutab võtmerõnga ja nimekirja failide kohta md5 ja
   sha256 kontrollsummad;
-* korraldaja saadab 20.02.2015 võtmerõnga ja nimekirja failid ning 
+* korraldaja saadab %d.%m.%Y võtmerõnga ja nimekirja failid ning 
   kontrollsummad iga osaleja primaarsele e-posti aadressile signeerituna
   korraldaja võtmega ja kürpteerituna osaleja avaliku võtmega;
 
