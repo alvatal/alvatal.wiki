@@ -109,7 +109,7 @@ Järeltöö/signeerimine
 > eraldi, sel juhul pead signeerima iga UIDi eraldi ja saatma 
 > signeeritud võtme vastava e-posti aadressi peale. Kuna antud protsess 
 > on küllaltki aeganõudev, siis võid kasutada 
-> [PIUS](http://www.phildev.net/pius/) nimelist tarkvara;
+> [PIUS](http://www.phildev.net/pius/) nimelist tarkvara.
 
 * e-kiri peab olema signeeritud osaleja poolt ja krütpeeritud võtme
   omaniku avaliku võtmega;
