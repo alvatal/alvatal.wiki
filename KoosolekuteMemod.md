@@ -1,4 +1,6 @@
 # 27.02.2015
+Aeg, koht: 19:00 - 20:00 Skype/IRC
+
 Teemad:
  - juhatuse töökorralduse arutamine ja kokkuleppimine
  - laukuri määramine ja raamatupidamise olukord
