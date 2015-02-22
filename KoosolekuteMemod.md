@@ -1,5 +1,5 @@
 # 27.02.2015
-Aeg, koht: 19:00 - 20:00 Skype/IRC
+Aeg, koht: 19:00 - 20:00 Skype/IRC -> vt [[InfoOsakond]] lõpus olevaid ideid...
 
 Teemad:
  - juhatuse töökorralduse arutamine ja kokkuleppimine
