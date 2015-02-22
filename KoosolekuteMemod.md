@@ -10,4 +10,5 @@ Teemad:
  - dokumendihalduri määramine ja liitumisavaldused
  - [[Projektid]]e ülevaade ja uudised
  - tugiteenus liikmete poolt (eriti, mis puudutab talgute- vms üritustejärgset toe pakkumist - valmisolek) + liikmete veebid panna viitama alvatal.ee peale
+ - sidekanali ja selle reageerimisaja kokkuleppimine iga juhatuse liikmega
  - küsimused-vastused-ettepanekud
