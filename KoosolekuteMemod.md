@@ -3,12 +3,12 @@ Aeg, koht: 19:00 - 20:00 Skype/IRC -> vt [[InfoOsakond]] lõpus olevaid ideid...
 
 Teemad:
  - juhatuse töökorralduse arutamine ja kokkuleppimine
+  - juhatuse liikmte sidekanalid
  - laekuri määramine ja raamatupidamise olukord
-  - pangaarved
- - muude varade ülevaade (veeb jne)
+  - pangaarve(d)
+ - muude varade ülevaade
   - domeeni omanikuvahtus
  - dokumendihalduri määramine ja liitumisavaldused
  - [[Projektid]]e ülevaade ja uudised
  - tugiteenus liikmete poolt (eriti, mis puudutab talgute- vms üritustejärgset toe pakkumist - valmisolek) + liikmete veebid panna viitama alvatal.ee peale
- - sidekanali ja selle reageerimisaja kokkuleppimine iga juhatuse liikmega
  - küsimused-vastused-ettepanekud
