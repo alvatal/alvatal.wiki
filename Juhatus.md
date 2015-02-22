@@ -22,3 +22,8 @@ NB! Juhatuse liikmed on teadlikud (vähemalt) järgmistest [MTÜS](https://www.r
 * Lauri Võsandi - @v6sa
 
 ## Kontakt
+* juhatus@alvatal.ee
+
+
+## Koosolekud
+* [[KoosolekuteMemod]]
