@@ -7,7 +7,7 @@ Teha:
 * Leida asjalik reaalajasuhtlusvahend koos heli ja videoülekande võimekusega (WebRTC?)
 * Täiendada Pingviini vikit asjaliku sisuga ning viidata sinna, näiteks kinnitatud toega riistvara mille kohta saab infot Tallinna Haridusameti piloodis kokku korjatud kogemusest
 
-Ideed by Edmund:
+**Ideed by Edmund:**
 Alvatali serverisse võiks tekitada sellise WebRTC-põhise suhtluse, mis hoiaks vestluste logisid, võimaldaks etteantud asukohta salvestada (kasvõi kohalikku masinasse, veebi ehk ka) ja toetaks videokonverentsi koos töölaua jagamisega. Vahendid ja funktsionaalsus on selleks väidetavalt olemas - http://www.webrtc.org/reference
 Siis on üks kindel aadress (nt info.alvatal.ee), mille kaudu suhelda saab. Piisaks vast ühest instantsist kus siis erinevaid kanaleid luua saab (juhatus, liikmed, erinevad projektid, Vaba Tarkvara Klubi, Estobuntu kanal, Pingviin.org kanal vms).
 
