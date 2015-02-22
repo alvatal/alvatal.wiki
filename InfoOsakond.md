@@ -6,3 +6,25 @@
 Teha:
 * Leida asjalik reaalajasuhtlusvahend koos heli ja videoülekande võimekusega (WebRTC?)
 * Täiendada Pingviini vikit asjaliku sisuga ning viidata sinna, näiteks kinnitatud toega riistvara mille kohta saab infot Tallinna Haridusameti piloodis kokku korjatud kogemusest
+
+Ideed by Edmund:
+Alvatali serverisse võiks tekitada sellise WebRTC-põhise suhtluse, mis hoiaks vestluste logisid, võimaldaks etteantud asukohta salvestada (kasvõi kohalikku masinasse, veebi ehk ka) ja toetaks videokonverentsi koos töölaua jagamisega. Vahendid ja funktsionaalsus on selleks väidetavalt olemas - http://www.webrtc.org/reference
+Siis on üks kindel aadress (nt info.alvatal.ee), mille kaudu suhelda saab. Piisaks vast ühest instantsist kus siis erinevaid kanaleid luua saab (juhatus, liikmed, erinevad projektid, Vaba Tarkvara Klubi, Estobuntu kanal, Pingviin.org kanal vms).
+
+Võimalikke reaalaja suhtlusvahendeid
+* WebRTC-põhised:
+  - [VLine](https://vline.com/)
+  - [appear.in](https://appear.in/)
+  - [talky.io](https://talky.io/)
+  - [tawk.com](https://tawk.com/)
+  - [meet.jit.si](https://meet.jit.si/) (vaid Chrome, Chromium, Opera)
+  - [rabb.it](https://rabb.it/) - üks huvitavamaid lahendusi veebipõhiseks koostööks... (Mac OS'i baasil)
+  - [Firefox Hello](https://www.mozilla.org/et/firefox/hello/)
+  - [bistri.com](https://bistri.com/)
+  - [Twelephone](https://twitter.com/twelephone) - vaid Twitteri keskkonnas
+  - [Facebook Messenger](http://askubuntu.com/questions/531668/ubuntu-14-04-lts-supports-facebook-messenger-how-to-install-facebook-messe)
+* [Blink](http://icanblink.com/) - väga hea heliga ja seda saab ka salvestada, videot ei ole (Sip2Sip kontot saab nt Androidis [CSipSimple'iga](https://play.google.com/store/apps/details?id=com.csipsimple)'iga kasutada)
+* [Google Hangout](https://plus.google.com/hangouts/active)
+* [Jitsi](https://jitsi.org/) - [FOSDEM 2015](https://fosdem.org/2015/) raames tuli uus versioon välja...
+* [Linphone](http://www.linphone.org/) (SIP'i klient), saab ka heli salvestada
+* [Tox](https://tox.im/)
