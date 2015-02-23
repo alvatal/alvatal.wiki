@@ -20,7 +20,7 @@ Talgujuhid:
 * Läänemaa
 * Hiiumaa
 
-Talgujuht registreerib talgud [teemeara.ee](http://teemeara.ee/talgujuhile) keskkonnas ja märgib märksõnaks vabavara - nii saab hiljem selle alusel välja filtreerida. Talguliik on hetkel "muud talgud".
+Talgujuht registreerib talgud [teemeara.ee](http://teemeara.ee/talgujuhile) keskkonnas ja märgib märksõnaks vabavara ehk siis Vabavaratalgud {linnanimi} {aasta} (nt Vabavaratalgud Rapla 2015) - nii saab hiljem selle alusel välja filtreerida. Talguliik on hetkel "muud talgud" - kui vabavaratalgud muutuvad regulaarseks ja populaarseks siis võib olla võimalik ka eraldi talguliigi tekkimine.
 
 2014 aasta üritust vedas Edmund
 http://www.teemeara.ee/uudised/vabavara-talgud-3-mail
