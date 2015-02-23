@@ -10,7 +10,7 @@ Talgujuhid:
 * Tartumaa
 * Lääne-Virumaa - Rakvere - Günter Kits
 * Viljandimaa
-* Raplamaa - Rapla - Edmund Laugasson
+* Raplamaa - Rapla - Edmund Laugasson - http://talgud.teemeara.ee/events/vabavaratalgud-rapla-1 (hetkel veel kontrollimisel)
 * Võrumaa
 * Saaremaa
 * Jõgevamaa
