@@ -2,6 +2,7 @@
 - Teeme Ära!: <http://www.teemeara.ee/et>
 - Talgute üldinfo ja ka registreerumine - http://alvatal.ee/private/
  - Q: kuidas see suhestub teemeara.ee lehel liitumisega ? (MartinP)
+ - A: (Edmund) niipalju, et kogutakse kontakte inimestest kes abi vajavad ehk siis sisuliselt eelregistreerumine. Talgutele registreerumine toimub ikka konkreetse talgu juures, mis tuleb eelnevalt teemeara.ee peal registreerida (vt allpool näidet) ja inimesi sinna kutsuda osalema. Ehk siis teiste sõnadega kui http://alvatal.ee/private/ peal oleval lingil on toimunud registreerumine siis saab neile inimestele juba otse teada anda nende elukohas talgute toimumisest ja saata teemeara.ee keskkonnas oleva talgu otselink, et nad saaksid juba otse sinna registreeruda. See tuleb veel eraldi korraldada, et iga maakonna talgujuht saaks tema maakonnas eelregistreerunud talgulistest teada.
 
 Talgujuhid:
 * Pärnu maakond
