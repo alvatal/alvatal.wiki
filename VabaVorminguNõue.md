@@ -1,8 +1,6 @@
-# Vabade vormingute teavitustöö
-
 Käesolevalt lehelt leiate e-kirjade malle mida võite vabalt kasutada tähelepanu juhtimiseks failivormingute saagale.
 
-## Tähelepanu juhtimiseks veebis olevatele PDF vormidele
+### Tähelepanu juhtimiseks veebis olevatele PDF vormidele
 
 Tere,
 
@@ -20,7 +18,7 @@ Kati Karu
 
 1. http://veebi.leht/index.html
 
-# E-kirja jalusesse lisamiseks LibreOffice manuste saatmisel
+### E-kirja jalusesse lisamiseks LibreOffice manuste saatmisel
 
 E-kirjaga kaasapandud OpenDocument vormingus faili(de) avamiseks on vajalik sobiva programmi või internetiühenduse olemasolu. Selleks sobib näiteks LibreOffice, mida saab jäädavalt tasuta alla laadida:
 http://www.libreoffice.ee/laadi-alla/
