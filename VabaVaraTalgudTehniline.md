@@ -6,6 +6,7 @@ Palume paigaldada Linux järgmiselt:
 * swap = RAM (võiks olla ⩾4GB)
 * / umbes 10 GB (kui ruumi on)
 * /home ülejäänud kettaosa
+
 Oluline on /home eraldi kettaosale paigaldada, et pärast lihtsam oleks.
 
 ### Alglaadimise parameetrid
