@@ -6,10 +6,8 @@
 * [ID-kaarditarkvara Ubuntule ja selle sugulastele](https://github.com/alvatal/vabavaratalgud/wiki/ID-kaarditarkvara-Ubuntule-ja-selle-sugulastele)
 * [Netipulk](https://github.com/alvatal/vabavaratalgud/wiki/Netipulk)
 * [Ikoonid Ubuntu töölauale](https://github.com/alvatal/vabavaratalgud/wiki/Ikoonid-Ubuntu-t%C3%B6%C3%B6lauale)
+* [Privaatsuse taastamine Ubuntus (Fixubuntu)](https://github.com/alvatal/vabavaratalgud/wiki/Fixubuntu)
 
-### Fixubuntu
-https://fixubuntu.com/  
-`wget -q https://fixubuntu.com/fixubuntu.sh && sh fixubuntu.sh && rm fixubuntu.sh`  
 
 ### Monitor
 * http://viki.pingviin.org/Monitori_resolutsiooni_ja_sageduse_muutmine
