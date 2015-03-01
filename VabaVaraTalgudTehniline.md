@@ -28,12 +28,4 @@
 * [EMHI ekraanividin](https://github.com/alvatal/vabavaratalgud/wiki/EMHI-ekraanividin)
 * [Adobe Reader (Debiani-põhised distrod)](https://github.com/alvatal/vabavaratalgud/wiki/Adobe-Reader-%28Debiani-p%C3%B5hised-distrod%29)
 * [Numlock (Debiani-põhised distrod)](https://github.com/alvatal/vabavaratalgud/wiki/Numlock-%28Debiani-p%C3%B5hised-distrod%29)
-
-### Toitenupp
-Kui mingil põhjusel vaja arvuti sulgeda toitenupule vajutades.  
-Vajadusel luua eelnevalt kataloog: `sudo mkdir /etc/acpi/`  
-
-Loome/avame faili: `sudo nano /etc/acpi/powerbtn.sh`
-
-faili sisuks kirjutada:
-`/sbin/shutdown -P now "Power button pressed"`
+* [Toitenupp](https://github.com/alvatal/vabavaratalgud/wiki/Toitenupp)
