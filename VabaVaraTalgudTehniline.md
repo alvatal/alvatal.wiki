@@ -37,7 +37,7 @@ Ava Ubuntu Tweak ja liigu: `Tweaks->Desktop icons` ja vali, milliseid ikoone tö
 
 ### Fixubuntu
 https://fixubuntu.com/  
-`wget -q -O - https://fixubuntu.com/fixubuntu.sh && sh fixubuntu.sh && rm fixubuntu.sh`  
+`wget -q https://fixubuntu.com/fixubuntu.sh && sh fixubuntu.sh && rm fixubuntu.sh`  
 
 ### Monitor
 * http://viki.pingviin.org/Monitori_resolutsiooni_ja_sageduse_muutmine
