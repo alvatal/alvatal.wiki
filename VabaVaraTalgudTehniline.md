@@ -111,8 +111,7 @@ Programm tööhoolikutele - silmade tervise hoidmiseks. Tervislik on 45 min tö�
 ### Ikoone LXDE töölauale
 Mõned neist sobivad ka teistele töölauakeskkondadele.
 
-Tee kindlaks optilise seadme tähis  
-`cat /proc/sys/dev/cdrom/info`  
+Tee kindlaks optilise seadme tähis: `cat /proc/sys/dev/cdrom/info`  
 
 _ava_optiline_seade.desktop_  
 `[Desktop Entry]`  
