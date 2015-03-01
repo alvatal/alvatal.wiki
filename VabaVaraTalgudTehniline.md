@@ -9,7 +9,7 @@ Palume paigaldada Linux järgmiselt:
 
 Oluline on /home eraldi kettaosale paigaldada, et pärast lihtsam oleks.
 
-### Süsteemi uuendamine
+### Süsteemi esimene uuendamine peale paigaldamist
 Esmalt luba partnerite varamu.
 sudo nano /etc/apt/sources.list  
 kui veel ei ole siis eemalda trellid järgmiste ridade eest:  
