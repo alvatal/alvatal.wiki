@@ -16,6 +16,12 @@ Kui ei taha paigaldus käivituda siis vaata alglaadimise parameetreid:
  * https://help.ubuntu.com/community/BootOptions
  * https://wiki.ubuntu.com/Kernel/KernelBootParameters
 
+### Kettajaotiste tabel
+Mõnikord tekib probleem, et süsteem ei käivitu peale paigaldamist. Probleem võib olla [GPT](http://en.wikipedia.org/wiki/GUID_Partition_Table) tabelis. Selle tulemusena võib olla vajalik kettajaotiste uuesti tegemine teises arvutis. Näiteks programmi gParted abil luua MSDOS tüüpi kettajaotustabel ning ka vajaminevad kettajaotised ja need formaatida. Edasi paigaldada süsteem loodud kettajaotistele.  
+
+Olemasolevale Ubuntu Linuxile gParted'i paigaldamine:  
+`sudo apt-get update && sudo apt-get -y install gparted && sudo ldconfig && sudo dpkg --configure -a && sudo apt-get clean`
+
 ### Süsteemi esimene uuendamine peale paigaldamist
 Esmalt luba partnerite varamu:  
 `sudo nano /etc/apt/sources.list`  
@@ -51,7 +57,7 @@ Otsi Pingviini Vikist sõna ["huawei"](http://viki.pingviin.org/index.php?title=
 
 ### Ikoonid töölauale
 See on mõeldud Ubuntule. Lubuntu, Estobuntu jaoks on eraldi teema allpool. Paigalda [Ubuntu Tweak](http://ubuntu-tweak.com/):  
-`sudo add-apt-repository -y ppa:tualatrix/ppa && sudo apt-get update && sudo apt-get -y install ubuntu-tweak`  
+`sudo add-apt-repository -y ppa:tualatrix/ppa && sudo apt-get update && sudo apt-get -y install ubuntu-tweak && sudo ldconfig && sudo dpkg --configure -a && sudo apt-get clean`  
 Ava Ubuntu Tweak ja liigu: `Tweaks->Desktop icons` ja vali, milliseid ikoone töölauale soovid.  
 
 ### Fixubuntu
