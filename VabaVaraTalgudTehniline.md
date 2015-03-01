@@ -179,7 +179,7 @@ Automaatkäivituse lubamine Google Hangout'i jaoks:
 `StartupWMClass=Chromium-browser`  
 `StartupNotify=true`  
 
-Salvesta see `~/.config/autostart/chromium-autostart.desktop` nimega. Seejärel ava Chromiumi seaded ja logi sisse.
+Salvesta see `~/.config/autostart/chromium-autostart.desktop` nimega. Seejärel ava Chromiumi seaded ja logi soovitud kasutajaga sisse.
 
 ### Ubuntu mittevabad lisad
 Otsida kas siis Tarkvarakeskuse või ka Synaptic'u vahendusel sõna _restricted_ ja paigaldada üks neist pakettidest. [Lisalugemist leiab siit](https://help.ubuntu.com/community/RestrictedFormats).  
