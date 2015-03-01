@@ -80,6 +80,12 @@ Lisainfo:
 * [ATI-AMD juhend Ubuntu wiki's](https://help.ubuntu.com/community/BinaryDriverHowto/AMD) | [32-bit Ubuntu](http://support.amd.com/en-us/download/desktop?os=Ubuntu+x86+32) | [64-bit Ubuntu](http://support.amd.com/en-us/download/desktop?os=Ubuntu+x86+64) | [32-bit & 64-bit Linux](http://support.amd.com/en-us/download/desktop?os=Linux+x86) | [ATI-AMD allalaadimisleht](http://support.amd.com/en-us/download)
 * [Teiste graafikakaartide juhised Ubuntu wiki's](https://help.ubuntu.com/community/BinaryDriverHowto)
 
+### SIS graafikakaart
+`wget http://pingviin.org/talgud/sis-graafika.txt -O sis-graafika.sh && sudo bash sis-graafika.sh`
+või:  
+`sed -i "s/splash/splash xforcevesa/g" /etc/default/grub && sudo update-grub && sudo mkdir /etc/X11/xorg.conf.d && sudo echo 'Section "Device"' > /etc/X11/xorg.conf.d/20-vesa.conf && sudo echo 'Identifier "My GPU"' >> /etc/X11/xorg.conf.d/20-vesa.conf && sudo echo 'Driver "vesa"' >> /etc/X11/xorg.conf.d/20-vesa.conf && sudo echo 'EndSection' >> /etc/X11/xorg.conf.d/20-vesa.conf`
+
+
 ### LibreOffice
 `sudo add-apt-repository -y ppa:libreoffice/ppa && sudo apt-get update && sudo apt-get -y dist-upgrade && sudo apt-get -y install libreoffice libreoffice-help-et libreoffice-l10n-et libreoffice-nlpsolver libreoffice-ogltrans libreoffice-presentation-minimizer libreoffice-report-builder libreoffice-style-galaxy libreoffice-templates && sudo apt-get -y remove libreoffice-style-tango && sudo ldconfig && sudo dpkg --configure -a && sudo apt-get clean`
 
@@ -173,12 +179,37 @@ Programm tööhoolikutele - silmade tervise hoidmiseks. Tervislik on 45 min tö�
 
 * [Teisi pilvekettaid](http://free-online-backup-services.com/)
 
-### Saaleala
+### Saaleala efektiivsem kasutamine
 [Allikas](https://help.ubuntu.com/community/SwapFaq). Optimeerime saaleala kasutust efektiivsemaks.
 * `sudo nano /etc/sysctl.conf`
 * lõppu lisa: `vm.swappiness=10`
 * salvestamiseks F3 ja väljumiseks F2  
 Peale taaskäivitamist jõustub seadistus.
+
+### Saaleala lisamine
+`wget http://pingviin.org/talgud/lisa_swap.txt -O lisa_swap.sh && sudo bash lisa_swap.sh`  
+või:  
+Tekitada skript (ava tekstiredaktor: leafpad, gedit, kate vms):  
+`#!/bin/bash`  
+`read -p "Sisesta swapi suurus (MB) [2048]: " size`  
+`if [ -z "$size" ]; then`  
+	`size=2048`  
+`fi`  
+
+`if echo $size | grep "^[0-9]*$" > /dev/null; then`  
+	`dd if=/dev/zero of=/swp_file bs=1M count=$size`  
+	`mkswap /swp_file`  
+	`chown root: /swp_file`  
+	`chmod 0600 /swp_file`  
+	`swapon -p10 /swp_file`  
+	`sed -i 's/ sw / sw,pri=100 /g' /etc/fstab`  
+	`echo -e "/swp_file\tswap\tswap\tdefaults,pri=10\t0\t0" >> /etc/fstab`  
+	`free -m`  
+`else`  
+	`echo "Sisesta ainult number"`  
+	`exit 1`  
+`fi`  
+Salvesta see saaleala.sh nimega ning käivita terminalis: `sudo sh saaleala.sh`  
 
 ### Ikoone LXDE töölauale
 Mõned neist sobivad ka teistele töölauakeskkondadele.
