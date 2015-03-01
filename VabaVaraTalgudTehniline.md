@@ -152,14 +152,10 @@ _kodu.desktop_
 `GenericName=Kodu`  
 `Comment=Kodukataloog`
 `Categories=FileManager;Utility;Core;GTK;`  
-`Exec=sh /etc/home.sh`  
+`Exec=pcmanfm %U`  
 `StartupNotify=true`  
 `Terminal=false`  
-`MimeType=x-directory/normal;inode/directory;`  
-
-_/etc/home.sh_  
-`#!/bin/sh`  
-`pcmanfm ~`  
+`MimeType=x-directory/normal;inode/directory;`   
 
 _praht.desktop_  
 `#!/usr/bin/env xdg-open`  
