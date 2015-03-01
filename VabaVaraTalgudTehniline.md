@@ -8,7 +8,7 @@
 * [Ikoonid Ubuntu töölauale](https://github.com/alvatal/vabavaratalgud/wiki/Ikoonid-Ubuntu-t%C3%B6%C3%B6lauale)
 * [Privaatsuse taastamine Ubuntus (Fixubuntu)](https://github.com/alvatal/vabavaratalgud/wiki/Fixubuntu)
 * [Monitori resolutsioon ja sageduse muutmine](http://viki.pingviin.org/Monitori_resolutsiooni_ja_sageduse_muutmine)
-* [Graafikakaardi tarkvara](https://github.com/alvatal/vabavaratalgud/wiki/Graafikakaardi-tarkvara)
+* [Graafikakaardi tarkvara (Debiani-põhised distrod)](https://github.com/alvatal/vabavaratalgud/wiki/Graafikakaardi-tarkvara-%28Debiani-p%C3%B5hised-distrod%29)
 * [SIS graafikakaart](https://github.com/alvatal/vabavaratalgud/wiki/SIS-graafikakaart)
 * [Uusim LibreOffice (Debiani-põhised distrod)](https://github.com/alvatal/vabavaratalgud/wiki/Uusim-LibreOffice-%28Debiani-p%C3%B5hised-distrod%29)
 * [Bash'i aliased](https://github.com/alvatal/vabavaratalgud/wiki/Bash-alias)
