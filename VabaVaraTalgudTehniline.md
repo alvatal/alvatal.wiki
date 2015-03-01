@@ -68,3 +68,21 @@ seaded  ~/.config/lxpanel/Lubuntu/panels/panel
 * kohtspikri vorming: %A, %e.%B %Y
 
 [Allikas](https://help.ubuntu.com/community/Lubuntu/Documentation/CustomizingTheClock)
+
+### Varamud
+* sudo add-apt-repository -y ppa:rvm/smplayer
+* sudo add-apt-repository -y ppa:otto-kesselgulasch/gimp
+
+### libdvdcss
+impordime GPG-võtme:
+`wget -O - http://download.videolan.org/pub/debian/videolan-apt.asc|sudo apt-key add -`
+
+Tekitame varamu faili:
+`sudo nano /etc/apt/sources.list.d/libdvdcss.list`
+
+`deb http://download.videolan.org/pub/debian/stable/ /`
+
+`#deb-src http://download.videolan.org/pub/debian/stable/ /`
+
+### Esmased programmid
+`sudo apt-get update && sudo apt-get -y install libdvdcss2 vlc smplayer smtube smplayer-themes smplayer-skins smplayer-translations cups-pdf gimp gimp-data-extras chromium-browser chromium-browser-l10n chromium-codecs-ffmpeg-extra pepperflashplugin-nonfree && sudo ldconfig && sudo dpkg --configure -a && sudo apt-get clean`
