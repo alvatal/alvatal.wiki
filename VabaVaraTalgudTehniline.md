@@ -141,6 +141,9 @@ Otsida kas siis Tarkvarakeskuse või ka Synaptic'u vahendusel sõna restricted j
 * **Ubuntu:** `sudo apt-get update && sudo apt-get -y install ubuntu-restricted-extras ubuntu-restricted-addons && sudo ldconfig && sudo dpkg --configure -a && sudo apt-get clean`
 * **Xubuntu:** `sudo apt-get update && sudo apt-get -y install xubuntu-restricted-extras xubuntu-restricted-addons && sudo ldconfig && sudo dpkg --configure -a && sudo apt-get clean`
 
+Vajadusel paigalda Synaptic:  
+`sudo apt-get update && sudo apt-get -y install synaptic && sudo ldconfig && sudo dpkg --configure -a && sudo apt-get clean`
+
 ### Vanemakontroll
 Esmalt vaja luua 2 kasutajat, millest üks peab olema tavakasutaja õigustes - seda kasutajat saabki siis piirama hakata. Saab piirata arvuti kasutusaega: ajavahemik sisselogimiseks (nt kl 7-21) ja kestvus kasutamiseks (nt 2 tundi) valitud ajavahemikus. Saab ka eraldi nädalapäevade kaupa määrata.
 
