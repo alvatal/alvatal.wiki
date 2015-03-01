@@ -16,10 +16,7 @@
 * [Kell LXDE-s](https://github.com/alvatal/vabavaratalgud/wiki/LXDE-kella-seaded)
 * [Varamud Ubuntule](https://github.com/alvatal/vabavaratalgud/wiki/Varamud-Ubuntule)
 * [Regioonidega DVD](https://github.com/alvatal/vabavaratalgud/wiki/Regioonidega-DVD)
-
-### Esmased programmid
-Paigaldame igapäevaseks tegevuseks vajalikud programmid ja teeme taaskäivituse:  
-`sudo apt-get update && sudo apt-get -y install libdvdcss2 vlc smplayer smtube smplayer-themes smplayer-skins smplayer-translations cups-pdf inkscape gimp gimp-data-extras chromium-browser chromium-browser-l10n chromium-codecs-ffmpeg-extra pepperflashplugin-nonfree skype && sudo ldconfig && sudo dpkg --configure -a && sudo apt-get clean && sudo reboot`
+* [Ubuntu esmased programmid](https://github.com/alvatal/vabavaratalgud/wiki/Ubuntu-esmased-programmid)
 
 ### Google Hangout plugin
 Vaata, mis süsteem on: `uname -a` - kui näed muuhulgas x86_64 siis on 64-bit, vastasel juhul 32-bit.  
