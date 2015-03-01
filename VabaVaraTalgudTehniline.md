@@ -23,31 +23,7 @@
 * [Arvutiga töötamise tervishoid - Workrave](https://github.com/alvatal/vabavaratalgud/wiki/Workrave)
 * [Pilvekettad](https://github.com/alvatal/vabavaratalgud/wiki/Pilvekettad)
 * [Saaleala efektiivsus](https://github.com/alvatal/vabavaratalgud/wiki/Saaleala-efektiivsus)
-
-### Saaleala lisamine
-`wget http://pingviin.org/talgud/lisa_swap.txt -O lisa_swap.sh && sudo bash lisa_swap.sh`  
-või:  
-Tekitada skript (ava tekstiredaktor: leafpad, gedit, kate vms):  
-`#!/bin/bash`  
-`read -p "Sisesta swapi suurus (MB) [2048]: " size`  
-`if [ -z "$size" ]; then`  
-	`size=2048`  
-`fi`  
-
-`if echo $size | grep "^[0-9]*$" > /dev/null; then`  
-	`dd if=/dev/zero of=/swp_file bs=1M count=$size`  
-	`mkswap /swp_file`  
-	`chown root: /swp_file`  
-	`chmod 0600 /swp_file`  
-	`swapon -p10 /swp_file`  
-	`sed -i 's/ sw / sw,pri=100 /g' /etc/fstab`  
-	`echo -e "/swp_file\tswap\tswap\tdefaults,pri=10\t0\t0" >> /etc/fstab`  
-	`free -m`  
-`else`  
-	`echo "Sisesta ainult number"`  
-	`exit 1`  
-`fi`  
-Salvesta see saaleala.sh nimega ning käivita terminalis: `sudo sh saaleala.sh`  
+* [Saaleala lisamine](https://github.com/alvatal/vabavaratalgud/wiki/Saaleala-lisamine) 
 
 ### Ikoone LXDE töölauale
 Mõned neist sobivad ka teistele töölauakeskkondadele. Siintoodud *.desktop failid on soovitav lisaks töölauale salvestada ka `~/.local/share/applications/` kataloogi. Kui soovitakse neid ka külalise kasutajale ja veel loomata kasutajatele siis `/etc/skel/Töölaud/` ja `/etc/skel/.local/share/applications/` kataloogi tuleks loodud ikoonid veel kopeerida.
