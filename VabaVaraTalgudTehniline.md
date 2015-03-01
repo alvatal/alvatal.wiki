@@ -50,8 +50,8 @@ Kui on Inteli graafikakaart siis [tarkvara leiab siit](https://01.org/linuxgraph
 ATI-AMD, nVidia puhul on Ubuntus [rakendus "Additional drivers"](http://askubuntu.com/questions/47506/how-do-i-install-additional-drivers).
 
 Lisainfo:
-* [nVidia UNIX'i juhtprogrammide leht](http://www.nvidia.com/object/unix.html)
-* [ATI-AMD juhend Ubuntu wiki's](https://help.ubuntu.com/community/BinaryDriverHowto/AMD)
+* [nVidia UNIX'i juhtprogrammide leht](http://www.nvidia.com/object/unix.html) | [Ubuntu juhis](https://help.ubuntu.com/community/BinaryDriverHowto/Nvidia)
+* [ATI-AMD juhend Ubuntu wiki's](https://help.ubuntu.com/community/BinaryDriverHowto/AMD) | [32-bit Ubuntu](http://support.amd.com/en-us/download/desktop?os=Ubuntu+x86+32) | [64-bit Ubuntu](http://support.amd.com/en-us/download/desktop?os=Ubuntu+x86+64) | [32-bit & 64-bit Linux](http://support.amd.com/en-us/download/desktop?os=Linux+x86)
 * [Teiste graafikakaartide juhised Ubuntu wiki's](https://help.ubuntu.com/community/BinaryDriverHowto)
 
 ### LibreOffice
