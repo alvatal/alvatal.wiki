@@ -39,6 +39,7 @@ Debian, Ubuntu paigaldus:
 
 ### Blink
 [Varamud Debianile, Ubuntule](http://projects.ag-projects.com/projects/documentation/wiki/Repositories)  
+Konto tekitamine käib peale paigaldamist programmi kasutajaliidese kaudu.  
 
 Ubuntu 14.04 LTS jaoks paigaldus:  
 `wget -qO - http://download.ag-projects.com/agp-debian-gpg.key | sudo apt-key add - && sudo sh -c 'echo "deb http://ag-projects.com/ubuntu trusty main" > /etc/apt/sources.list.d/blink.list && sudo apt-get update && sudo apt-get -y install blink && sudo ldconfig && sudo dpkg --configure -a && sudo apt-get clean`
