@@ -26,8 +26,13 @@ lõikepildid lisaks (maht ~730 MB):
 `sudo apt-get update && sudo apt-get -y dist-upgrade && sudo ldconfig && sudo dpkg --configure -a && sudo apt-get clean`
 
 ### Bash'i aliased
+Ava tekstiredaktor:
+* `leafpad ~/.bash_aliases` - graafiline
+* `gedit ~/.bash_aliases` - graafiline
+* `nano ~/.bash_aliases` - terminalis (F3 salvestab, F2 väljub)
 
-**`leafpad ~/.bash_aliases` või ka `gedit ~/.bash_aliases`**  Vt [artikkel aliased](http://viki.pingviin.org/Alias)
+Vt [artikkel aliased](http://viki.pingviin.org/Alias)
+
 
 `alias u='sudo apt-get update && sudo apt-get dist-upgrade'`
 
