@@ -22,13 +22,7 @@
 * [Vanemakontroll](https://github.com/alvatal/vabavaratalgud/wiki/Vanemakontroll)
 * [Arvutiga töötamise tervishoid - Workrave](https://github.com/alvatal/vabavaratalgud/wiki/Workrave)
 * [Pilvekettad](https://github.com/alvatal/vabavaratalgud/wiki/Pilvekettad)
-
-### Saaleala efektiivsem kasutamine
-[Allikas](https://help.ubuntu.com/community/SwapFaq). Optimeerime saaleala kasutust efektiivsemaks.
-* `sudo nano /etc/sysctl.conf`
-* lõppu lisa: `vm.swappiness=10`
-* salvestamiseks F3 ja väljumiseks F2  
-Peale taaskäivitamist jõustub seadistus.
+* [Saaleala efektiivsus](https://github.com/alvatal/vabavaratalgud/wiki/Saaleala-efektiivsus)
 
 ### Saaleala lisamine
 `wget http://pingviin.org/talgud/lisa_swap.txt -O lisa_swap.sh && sudo bash lisa_swap.sh`  
