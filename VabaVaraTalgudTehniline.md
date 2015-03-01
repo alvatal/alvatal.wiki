@@ -362,3 +362,11 @@ _sudo nano /etc/rc.local_
 `/usr/bin/numlockx on`  
 `exit 0`  
 nano kiirklahvid: F3 salvestab, F2 väljub.
+
+### Toitenupp
+Kui mingil põhjusel vaja arvuti sulgeda toitenupule vajutades.  
+
+Avame: `sudo nano /etc/acpi/powerbtn.sh`
+
+faili sisuks kirjutada:
+`/sbin/shutdown -P now "Power button pressed"`
