@@ -130,6 +130,8 @@ Programm tööhoolikutele - silmade tervise hoidmiseks. Tervislik on 45 min tö�
 [Allikas](https://help.ubuntu.com/community/SwapFaq). Optimeerime saaleala kasutust efektiivsemaks.
 * `sudo nano /etc/sysctl.conf`
 * lõppu lisa: `vm.swappiness=10`
+* salvestamiseks F3 ja väljumiseks F2  
+Peale taaskäivitamist jõustub seadistus.
 
 ### Ikoone LXDE töölauale
 Mõned neist sobivad ka teistele töölauakeskkondadele.
