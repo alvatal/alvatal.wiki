@@ -153,6 +153,13 @@ Krüpteeritud (regioonidega) DVD-de mängimiseks.
 Paigaldame igapäevaseks tegevuseks vajalikud programmid ja teeme taaskäivituse:  
 `sudo apt-get update && sudo apt-get -y install libdvdcss2 vlc smplayer smtube smplayer-themes smplayer-skins smplayer-translations cups-pdf inkscape gimp gimp-data-extras chromium-browser chromium-browser-l10n chromium-codecs-ffmpeg-extra pepperflashplugin-nonfree skype && sudo ldconfig && sudo dpkg --configure -a && sudo apt-get clean && sudo reboot`
 
+### Google Hangout plugin
+Vaata, mis süsteem on: `uname -a` - kui näed muuhulgas x86_64 siis on 64-bit, vastasel juhul 32-bit.  
+Laadi alla: https://www.google.com/tools/dlpage/hangoutplugin/download.html  
+Paigalda:
+* 32-bit: `sudo dpkg -i google-talkplugin_current_i386.deb && sudo ldconfig && sudo dpkg --configure -a && sudo apt-get clean`
+* 64-bit: `sudo dpkg -i google-talkplugin_current_amd64.deb && sudo ldconfig && sudo dpkg --configure -a && sudo apt-get clean`
+
 ### Ubuntu mittevabad lisad
 Otsida kas siis Tarkvarakeskuse või ka Synaptic'u vahendusel sõna _restricted_ ja paigaldada üks neist pakettidest. [Lisalugemist leiab siit](https://help.ubuntu.com/community/RestrictedFormats).  
 * **Kubuntu:** `sudo apt-get update && sudo apt-get -y install kubuntu-restricted-extras kubuntu-restricted-addons && sudo ldconfig && sudo dpkg --configure -a && sudo apt-get clean`
