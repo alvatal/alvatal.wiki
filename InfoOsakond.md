@@ -35,14 +35,10 @@ Saab teha vestlusgruppe, faile vahetada, toimib heli- ja videovestlus.
 Esimesel käivitamisel tekitab ID, mis salvestub ~/.config/tox/ kausta - seda kausta tuleb siis pilveketta kaudu näiteks varundada, et säiliks sama ID ja sõprade nimekiri.  
 
 Debian, Ubuntu paigaldus:  
-`sudo apt-key del 0C2E03A0` (juhul kui oli vana võti veel imporditud varasemast)  
-`sudo sh -c 'echo "deb https://repo.tox.im/ nightly main" > /etc/apt/sources.list.d/tox.list'`  
-`wget -qO - https://repo.tox.im/pubkey.gpg | sudo apt-key add -`  
-`sudo apt-get -y install apt-transport-https`  
-`sudo apt-get -y install qtox` (veel on olemas ka _qtox-unity_ pakett)
+`sudo apt-key del 0C2E03A0 && sudo sh -c 'echo "deb https://repo.tox.im/ nightly main" > /etc/apt/sources.list.d/tox.list' && wget -qO - https://repo.tox.im/pubkey.gpg | sudo apt-key add - && sudo apt-get update && sudo apt-get -y install apt-transport-https qtox && sudo ldconfig && sudo dpkg --configure -a && sudo apt-get clean`
 
 ### Blink
 [Varamud Debianile, Ubuntule](http://projects.ag-projects.com/projects/documentation/wiki/Repositories)  
 
 Ubuntu 14.04 LTS jaoks paigaldus:  
-`wget http://download.ag-projects.com/agp-debian-gpg.key && sudo apt-key add agp-debian-gpg.key && rm agp-debian-gpg.key && sudo add-apt-repository "deb http://ag-projects.com/ubuntu trusty main" && sudo apt-get update && sudo apt-get -y install blink && sudo ldconfig && sudo dpkg --configure -a && sudo apt-get clean`
+`wget -qO - http://download.ag-projects.com/agp-debian-gpg.key | sudo apt-key add - && sudo sh -c 'echo "deb http://ag-projects.com/ubuntu trusty main" > /etc/apt/sources.list.d/blink.list && sudo apt-get update && sudo apt-get -y install blink && sudo ldconfig && sudo dpkg --configure -a && sudo apt-get clean`
