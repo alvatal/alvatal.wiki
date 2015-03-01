@@ -75,6 +75,7 @@ seaded  ~/.config/lxpanel/Lubuntu/panels/panel
 
 ### libdvdcss
 impordime GPG-võtme:
+
 `wget -O - http://download.videolan.org/pub/debian/videolan-apt.asc|sudo apt-key add -`
 
 Tekitame varamu faili:
