@@ -27,8 +27,10 @@ lõikepildid lisaks (maht ~730 MB):
 
 ### Bash'i aliased
 Ava tekstiredaktor:
-* `leafpad ~/.bash_aliases` - graafiline
-* `gedit ~/.bash_aliases` - graafiline
+* `leafpad ~/.bash_aliases` - graafiline (LXDE, XFCE)
+* `gedit ~/.bash_aliases` - graafiline (Gnome)
+* `kate ~/.bash_aliases` - graafiline (KDE)
+* `pluma ~/.bash_aliases` - graafiline (Mate)
 * `nano ~/.bash_aliases` - terminalis (F3 salvestab, F2 väljub)
 
 Vt [artikkel aliased](http://viki.pingviin.org/Alias)
