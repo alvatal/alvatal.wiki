@@ -30,7 +30,7 @@ Eemaldame vanad tuumad:
 `dpkg -l 'linux-*' | sed '/^ii/!d;/'"$(uname -r | sed "s/\(.*\)-\([^0-9]\+\)/\1/")"'/d;s/^[^ ]* [^ ]* \([^ ]*\).*/\1/;/[0-9]/!d' | xargs sudo apt-get -y purge`
 
 ### Ikoonid töölauale
-Paigalda [Ubuntu Tweak](http://ubuntu-tweak.com/):  
+See on mõeldud Ubuntule. Lubuntu, Estobuntu jaoks on eraldi teema allpoo. Paigalda [Ubuntu Tweak](http://ubuntu-tweak.com/):  
 `sudo add-apt-repository -y ppa:tualatrix/ppa && sudo apt-get update && sudo apt-get -y install ubuntu-tweak`  
 Ava Ubuntu Tweak ja liigu: `Tweaks->Desktop icons` ja vali, milliseid ikoone töölauale soovid.  
 
