@@ -30,7 +30,7 @@ Võimalikke reaalaja suhtlusvahendeid
 * [Tox](https://tox.im/) - soovitavalt qtox
 
 ### Tox
-[Binaarid](https://wiki.tox.im/Binaries) | [Klientide võrdlus](https://wiki.tox.im/Clients#Features)
+[Binaarid](https://wiki.tox.im/Binaries) | [Klientide võrdlus](https://wiki.tox.im/Clients#Features)  
 `sudo apt-key del 0C2E03A0`  
 `sudo sh -c 'echo "deb https://repo.tox.im/ nightly main" > /etc/apt/sources.list.d/tox.list'`  
 `wget -qO - https://repo.tox.im/pubkey.gpg | sudo apt-key add -`  
