@@ -1,16 +1,7 @@
 * [Distro valik](https://github.com/alvatal/vabavaratalgud/wiki/DistroValik)
 * [Linuxi paigaldamine talgutel](https://github.com/alvatal/vabavaratalgud/wiki/LinuxiPaigaldamineTalgutel)
 * [GPT-probleem](https://github.com/alvatal/vabavaratalgud/wiki/GPT-probleem)
-
-### Süsteemi esimene uuendamine peale paigaldamist
-Esmalt luba partnerite varamu:  
-`sudo nano /etc/apt/sources.list`  
-kui veel ei ole siis eemalda trellid järgmiste ridade eest:  
-`deb http://archive.canonical.com/ubuntu trusty partner`  
-`deb http://extras.ubuntu.com/ubuntu trusty main`  
-Salvesta, sulge ja käivita uuendamine:  
-`sudo apt-get update && sudo apt-get -y dist-upgrade && sudo ldconfig && sudo dpkg --configure -a && sudo apt-get clean && sudo update-grub && sudo reboot`  
-Arvutile tehakse taaskäivitus kuna muuhulgas uuendati ära ka [tuum](http://et.wikipedia.org/wiki/Linux_%28tuum%29).
+* [Esimene uuendamine](https://github.com/alvatal/vabavaratalgud/wiki/Esimene-uuendamine)
 
 ### Vanade tuumade eemaldamine
 **NB! Seda teha siis kui juba töötatakse uusima tuuma pealt!** | [Allikas](https://ubuntugenius.wordpress.com/2011/01/08/ubuntu-cleanup-how-to-remove-all-unused-linux-kernel-headers-images-and-modules/)  
