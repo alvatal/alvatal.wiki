@@ -9,6 +9,15 @@ Palume paigaldada Linux järgmiselt:
 
 Oluline on /home eraldi kettaosale paigaldada, et pärast lihtsam oleks.
 
+### Süsteemi uuendamine
+Esmalt luba partnerite varamu.
+sudo nano /etc/apt/sources.list  
+kui veel ei ole siis eemalda trellid järgmiste ridade eest:  
+deb http://archive.canonical.com/ubuntu trusty partner  
+deb http://extras.ubuntu.com/ubuntu trusty main  
+Salvesta, sulge ja käivita:  
+`sudo apt-get update && sudo apt-get -y dist-upgrade && sudo ldconfig && sudo dpkg --configure -a && sudo apt-get clean`
+
 ### Alglaadimise parameetrid
 * https://help.ubuntu.com/community/BootOptions
 * https://wiki.ubuntu.com/Kernel/KernelBootParameters
@@ -21,9 +30,6 @@ Oluline on /home eraldi kettaosale paigaldada, et pärast lihtsam oleks.
 
 lõikepildid lisaks (maht ~730 MB):
 `sudo apt-get update && sudo apt-get -y dist-upgrade && sudo apt-get -y install openclipart-libreoffice openclipart2-libreoffice && sudo ldconfig && sudo dpkg --configure -a && sudo apt-get clean`
-
-### Uuendamine
-`sudo apt-get update && sudo apt-get -y dist-upgrade && sudo ldconfig && sudo dpkg --configure -a && sudo apt-get clean`
 
 ### Bash'i aliased
 Ava tekstiredaktor:
@@ -80,7 +86,7 @@ Tekitame varamu faili:
 `#deb-src http://download.videolan.org/pub/debian/stable/ /`
 
 ### Esmased programmid
-`sudo apt-get update && sudo apt-get -y install libdvdcss2 vlc smplayer smtube smplayer-themes smplayer-skins smplayer-translations cups-pdf inkscape gimp gimp-data-extras chromium-browser chromium-browser-l10n chromium-codecs-ffmpeg-extra pepperflashplugin-nonfree && sudo ldconfig && sudo dpkg --configure -a && sudo apt-get clean`
+`sudo apt-get update && sudo apt-get -y install libdvdcss2 vlc smplayer smtube smplayer-themes smplayer-skins smplayer-translations cups-pdf inkscape gimp gimp-data-extras chromium-browser chromium-browser-l10n chromium-codecs-ffmpeg-extra pepperflashplugin-nonfree skype && sudo ldconfig && sudo dpkg --configure -a && sudo apt-get clean`
 
 ### Vanemakontroll
 Esmalt vaja luua 2 kasutajat, millest üks peab olema tavakasutaja õigustes - seda kasutajat saabki siis piirama hakata. Saab piirata arvuti kasutusaega: ajavahemik sisselogimiseks (nt kl 7-21) ja kestvus kasutamiseks (nt 2 tundi) valitud ajavahemikus. Saab ka eraldi nädalapäevade kaupa määrata.
