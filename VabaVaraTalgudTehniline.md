@@ -51,7 +51,7 @@ ATI-AMD, nVidia puhul on Ubuntus [rakendus "Additional drivers"](http://askubunt
 
 Lisainfo:
 * [nVidia UNIX'i juhtprogrammide leht](http://www.nvidia.com/object/unix.html) | [Ubuntu juhis](https://help.ubuntu.com/community/BinaryDriverHowto/Nvidia)
-* [ATI-AMD juhend Ubuntu wiki's](https://help.ubuntu.com/community/BinaryDriverHowto/AMD) | [32-bit Ubuntu](http://support.amd.com/en-us/download/desktop?os=Ubuntu+x86+32) | [64-bit Ubuntu](http://support.amd.com/en-us/download/desktop?os=Ubuntu+x86+64) | [32-bit & 64-bit Linux](http://support.amd.com/en-us/download/desktop?os=Linux+x86)
+* [ATI-AMD juhend Ubuntu wiki's](https://help.ubuntu.com/community/BinaryDriverHowto/AMD) | [32-bit Ubuntu](http://support.amd.com/en-us/download/desktop?os=Ubuntu+x86+32) | [64-bit Ubuntu](http://support.amd.com/en-us/download/desktop?os=Ubuntu+x86+64) | [32-bit & 64-bit Linux](http://support.amd.com/en-us/download/desktop?os=Linux+x86) | [ATI-AMD allalaadimisleht](http://support.amd.com/en-us/download)
 * [Teiste graafikakaartide juhised Ubuntu wiki's](https://help.ubuntu.com/community/BinaryDriverHowto)
 
 ### LibreOffice
