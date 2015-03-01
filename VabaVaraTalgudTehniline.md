@@ -34,11 +34,12 @@ Eemaldame vanad tuumad:
 `dpkg -l 'linux-*' | sed '/^ii/!d;/'"$(uname -r | sed "s/\(.*\)-\([^0-9]\+\)/\1/")"'/d;s/^[^ ]* [^ ]* \([^ ]*\).*/\1/;/[0-9]/!d' | xargs sudo apt-get -y purge`
 
 ### ID-kaarditarkvara Ubuntule ja selle sugulastele
+Toetatud on nii 32-bit kui 64-bit.  
 `wget https://installer.id.ee/media/install-scripts/install-esteid-ubuntu.sh && sudo sh install-esteid-ubuntu.sh && rm install-esteid-ubuntu.sh`  
 Vajadusel muuta ära distro nimi skripti alguses (rida 5):  
 _on kirjutatud_ `OPSYS=$(cat /etc/lsb-release | grep CODENAME= | sed -e 's/DISTRIB_CODENAME=//')`  
 _kirjutada_ `OPSYS=trusty`  
-Siin "trusty" vastab Ubuntu 14.04 LTS ja selle baasil tehtud distro nimele. ID-kaardi baastarkvara 3.91 on toetatud veel ka Ubuntu 13.10 (saucy) kuid see Ubuntu versioon ei ole enam ametlikult toetatud ja on soovitav vahetada välja Ubuntu 14.04 LTS vastu. [Vt ka kuidas koodnime leida](http://askubuntu.com/questions/450298/how-to-get-ubuntu-distributions-full-code-name)
+Siin "trusty" vastab Ubuntu 14.04 LTS ja selle baasil tehtud distro nimele. ID-kaardi baastarkvara 3.91 on toetatud veel ka Ubuntu 13.10 (saucy) kuid see Ubuntu versioon ei ole enam ametlikult toetatud ja on soovitav vahetada välja Ubuntu 14.04 LTS vastu. Võib testida ka teiste Debiani-põhiste distrotega - võib minna õnneks. [Vt ka kuidas koodnime leida](http://askubuntu.com/questions/450298/how-to-get-ubuntu-distributions-full-code-name)
 
 ### Ikoonid töölauale
 See on mõeldud Ubuntule. Lubuntu, Estobuntu jaoks on eraldi teema allpool. Paigalda [Ubuntu Tweak](http://ubuntu-tweak.com/):  
