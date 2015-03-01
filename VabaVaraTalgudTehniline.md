@@ -26,7 +26,7 @@
 * [Saaleala lisamine](https://github.com/alvatal/vabavaratalgud/wiki/Saaleala-lisamine) 
 * [LXDE ikoonid](https://github.com/alvatal/vabavaratalgud/wiki/LXDE-ikoonid)  
 * [EMHI ekraanividin](https://github.com/alvatal/vabavaratalgud/wiki/EMHI-ekraanividin)
-* [Adobe Reader](https://github.com/alvatal/vabavaratalgud/wiki/Adobe-Reader)
+* [Adobe Reader](https://github.com/alvatal/vabavaratalgud/wiki/Adobe-Reader-%28Debiani-p%C3%B5hised-distrod%29)
 
 ### numlock sisse
 Seda siis mõistlik vaid lauaarvutile sättida.  
