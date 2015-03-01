@@ -1,6 +1,8 @@
 ### Distro valik
 * [Estobuntu](http://estobuntu.org/allalaadimine) - ID-kaarditarkvara kohe kaasas
 * [Mageia](https://www.mageia.org/et/) - ID-kaarditarkvara kohe kaasas
+* [Ubuntu](https://wiki.ubuntu.com/UbuntuFlavors)
+* Teisi valikuid: [distrowatch.com](http://distrowatch.com/) | [linux.com](http://www.linux.com/directory/Distributions/desktop)
 
 ### Paigaldamine
 Palume paigaldada Linux järgmiselt:
