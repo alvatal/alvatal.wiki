@@ -11,7 +11,7 @@ Talgujuhid:
 * Tartumaa
 * Lääne-Virumaa - Rakvere - Günter Kits
 * Viljandimaa
-* Raplamaa - Rapla - Edmund Laugasson - http://talgud.teemeara.ee/events/vabavaratalgud-rapla-1 (hetkel veel kontrollimisel), talgukood 150223001
+* Raplamaa - Rapla - Edmund Laugasson - http://talgud.teemeara.ee/events/vabavaratalgud-rapla-1, talgukood 150223001
 * Võrumaa
 * Saaremaa
 * Jõgevamaa
