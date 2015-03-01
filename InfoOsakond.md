@@ -27,4 +27,4 @@ Võimalikke reaalaja suhtlusvahendeid
 * [Google Hangout](https://plus.google.com/hangouts/active)
 * [Jitsi](https://jitsi.org/) - [FOSDEM 2015](https://fosdem.org/2015/) raames tuli uus versioon välja...
 * [Linphone](http://www.linphone.org/) (SIP'i klient), saab ka heli salvestada
-* [Tox](https://tox.im/)
+* [Tox](https://tox.im/) - soovitavalt qtox, vt [klientide võrdlust](https://wiki.tox.im/Clients#Features)
