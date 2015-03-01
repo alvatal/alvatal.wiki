@@ -135,7 +135,7 @@ Paigaldame igapäevaseks tegevuseks vajalikud programmid ja teeme taaskäivituse
 `sudo apt-get update && sudo apt-get -y install libdvdcss2 vlc smplayer smtube smplayer-themes smplayer-skins smplayer-translations cups-pdf inkscape gimp gimp-data-extras chromium-browser chromium-browser-l10n chromium-codecs-ffmpeg-extra pepperflashplugin-nonfree skype && sudo ldconfig && sudo dpkg --configure -a && sudo apt-get clean && sudo reboot`
 
 ### Ubuntu mittevabad lisad
-Otsida kas siis Tarkvarakeskuse või ka Synaptic'u vahendusel sõna restricted ja paigaldada üks neist pakettidest. [Lisalugemist leiab siit](https://help.ubuntu.com/community/RestrictedFormats).  
+Otsida kas siis Tarkvarakeskuse või ka Synaptic'u vahendusel sõna _restricted_ ja paigaldada üks neist pakettidest. [Lisalugemist leiab siit](https://help.ubuntu.com/community/RestrictedFormats).  
 * **Kubuntu:** `sudo apt-get update && sudo apt-get -y install kubuntu-restricted-extras kubuntu-restricted-addons && sudo ldconfig && sudo dpkg --configure -a && sudo apt-get clean`
 * **Lubuntu:** `sudo apt-get update && sudo apt-get -y install lubuntu-restricted-extras lubuntu-restricted-addons && sudo ldconfig && sudo dpkg --configure -a && sudo apt-get clean`
 * **Ubuntu:** `sudo apt-get update && sudo apt-get -y install ubuntu-restricted-extras ubuntu-restricted-addons && sudo ldconfig && sudo dpkg --configure -a && sudo apt-get clean`
