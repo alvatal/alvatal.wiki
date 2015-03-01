@@ -242,3 +242,7 @@ _sulge-arvuti.desktop_
 `StartupNotify=true`  
 `Terminal=false`  
 `MimeType=x-directory/normal;inode/directory;`  
+
+### EMHI ekraanividin
+http://www.ubuntuupdates.org/ppa/screenlets_stable  
+`sudo add-apt-repository -y ppa:screenlets/ppa && sudo apt-get update && sudo apt-get -y install emhi-screenlet`
