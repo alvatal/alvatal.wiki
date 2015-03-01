@@ -43,11 +43,20 @@ https://fixubuntu.com/
 * http://viki.pingviin.org/Monitori_resolutsiooni_ja_sageduse_muutmine
 
 ### Graafikakaardi tarkvara
-Vaatame, mis graafikakaart on:  
+Vaatame, mis graafikakaart on ja millise juhtprogrammiga töötab:  
 `lspci -k | grep -A 2 -i "VGA"`  
 
 Kui on Inteli graafikakaart siis [tarkvara leiab siit](https://01.org/linuxgraphics/downloads).  
 ATI-AMD, nVidia puhul on Ubuntus [rakendus "Additional drivers"](http://askubuntu.com/questions/47506/how-do-i-install-additional-drivers).
+
+3D-kiirenduse testimiseks paigaldame:  
+`sudo apt-get update && sudo apt-get -y install mesa-utils && sudo ldconfig && sudo dpkg --configure -a && sudo apt-get clean`  
+Testimiseks saab terminali kirjutada nii enne kui pärast graafikakaardi tarkvara paigaldamist:
+* glxgears - üks põhilisemaid teste
+* glxdemo
+* glxheads
+* glxinfo  
+Kes soovivad põhjalikumalt testida siis sobib [Phoronix Test Suite](http://www.phoronix-test-suite.com/)
 
 Lisainfo:
 * [nVidia UNIX'i juhtprogrammide leht](http://www.nvidia.com/object/unix.html) | [Ubuntu juhis](https://help.ubuntu.com/community/BinaryDriverHowto/Nvidia)
