@@ -32,7 +32,7 @@ Eemaldame vanad tuumad:
 ### Ikoonid töölauale
 Paigalda [Ubuntu Tweak](http://ubuntu-tweak.com/):  
 `sudo add-apt-repository -y ppa:tualatrix/ppa && sudo apt-get update && sudo apt-get -y install ubuntu-tweak`  
-Liigu: `Tweaks->Desktop icons` ja vali, milliseid ikoone töölauale soovid.  
+Ava Ubuntu Tweak ja liigu: `Tweaks->Desktop icons` ja vali, milliseid ikoone töölauale soovid.  
 
 ### Fixubuntu
 https://fixubuntu.com/  
