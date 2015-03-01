@@ -20,7 +20,7 @@ Salvesta, sulge ja käivita uuendamine:
 Arvutile tehakse taaskäivitus kuna muuhulgas uuendati ära ka [tuum](http://et.wikipedia.org/wiki/Linux_%28tuum%29).
 
 ### Vanade kernelite eemaldamine
-**NB! Seda teha siis kui juba töötatakse uusima kerneli pealt!**  
+**NB! Seda teha siis kui juba töötatakse uusima kerneli pealt!** | [Allikas](https://ubuntugenius.wordpress.com/2011/01/08/ubuntu-cleanup-how-to-remove-all-unused-linux-kernel-headers-images-and-modules/)  
 Vaatame olemasolevaid kerneleid: `ls -l /boot`  
 Vaatame, mis kerneli pealt töötame: `uname -r`  
 Eemaldame vanad kernelid:  
