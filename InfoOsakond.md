@@ -40,3 +40,9 @@ Debian, Ubuntu paigaldus:
 `wget -qO - https://repo.tox.im/pubkey.gpg | sudo apt-key add -`  
 `sudo apt-get -y install apt-transport-https`  
 `sudo apt-get -y install qtox` (veel on olemas ka _qtox-unity_ pakett)
+
+### Blink
+[Varamud Debianile, Ubuntule](http://projects.ag-projects.com/projects/documentation/wiki/Repositories)  
+
+Ubuntu 14.04 LTS jaoks paigaldus:  
+`wget http://download.ag-projects.com/agp-debian-gpg.key && sudo apt-key add agp-debian-gpg.key && rm agp-debian-gpg.key && sudo add-apt-repository "deb http://ag-projects.com/ubuntu trusty main" && sudo apt-get update && sudo apt-get -y install blink && sudo ldconfig && sudo dpkg --configure -a && sudo apt-get clean`
