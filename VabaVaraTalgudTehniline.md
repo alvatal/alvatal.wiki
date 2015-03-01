@@ -104,10 +104,8 @@ Programm tööhoolikutele - silmade tervise hoidmiseks. Tervislik on 45 min tö�
 `sudo add-apt-repository -y ppa:rob-caelers/workrave && sudo apt-get update && sudo apt-get install -y workrave && sudo ldconfig && sudo dpkg --configure -a && sudo apt-get clean`
 
 ### Pilvekettad
-* Dropbox
-`sudo apt-key adv --keyserver pgp.mit.edu --recv-keys 5044912E && sudo add-apt-repository "deb http://linux.dropbox.com/ubuntu $(lsb_release -sc) main" && sudo apt-get update && sudo apt-get install dropbox`
+* Dropbox `sudo apt-key adv --keyserver pgp.mit.edu --recv-keys 5044912E && sudo add-apt-repository "deb http://linux.dropbox.com/ubuntu $(lsb_release -sc) main" && sudo apt-get update && sudo apt-get install dropbox`
 
-* Mega Sync
-Mega Sync pakub 50 GB tasuta ja seda tugeva krüptoga (vaid kasutajal on ligipääs). Asub Uus-Meremaal. [Allikas](http://www.webupd8.org/2014/09/download-megasync-for-linux-desktops.html) | [Laadi alla](https://mega.co.nz/#sync!linux)
+* Mega Sync pakub 50 GB tasuta ja seda tugeva krüptoga (vaid kasutajal on ligipääs). Asub Uus-Meremaal. [Allikas](http://www.webupd8.org/2014/09/download-megasync-for-linux-desktops.html) | [Laadi alla](https://mega.co.nz/#sync!linux)
 
 * [Teisi pilvekettaid](http://free-online-backup-services.com/)
