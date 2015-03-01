@@ -24,3 +24,25 @@ lõikepildid lisaks (maht ~730 MB):
 
 ### Uuendamine
 `sudo apt-get update && sudo apt-get -y dist-upgrade && sudo ldconfig && sudo dpkg --configure -a && sudo apt-get clean`
+
+### Bash'i aliased
+
+**`leafpad ~/.bash_aliases` või ka `gedit ~/.bash_aliases`**  Vt [artikkel aliased](http://viki.pingviin.org/Alias)
+
+`alias u='sudo apt-get update && sudo apt-get dist-upgrade'`
+
+`alias k='sudo ldconfig && sudo dpkg --configure -a && sudo apt-get clean'`
+
+`alias i='sudo apt-get install'`
+
+`alias o='sudo apt-cache search'`
+
+`alias n='sudo apt-cache show'`
+
+`alias e='sudo apt-get remove'`
+
+`alias ae='sudo apt-get autoremove'`
+
+`alias p='sudo apt-cache policy'`
+
+`alias f='sudo apt-get install -f'`
