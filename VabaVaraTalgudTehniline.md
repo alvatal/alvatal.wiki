@@ -18,19 +18,8 @@
 * [Regioonidega DVD](https://github.com/alvatal/vabavaratalgud/wiki/Regioonidega-DVD)
 * [Ubuntu esmased programmid](https://github.com/alvatal/vabavaratalgud/wiki/Ubuntu-esmased-programmid)
 * [Google Hangout](https://github.com/alvatal/vabavaratalgud/wiki/Google-Hangout)
+* [Ubuntu mittevabad lisad](https://github.com/alvatal/vabavaratalgud/wiki/Ubuntu-mittevabad-lisad)
 
-### Ubuntu mittevabad lisad
-Otsida kas siis Tarkvarakeskuse või ka Synaptic'u vahendusel sõna _restricted_ ja paigaldada üks neist pakettidest. [Lisalugemist leiab siit](https://help.ubuntu.com/community/RestrictedFormats).  
-* **Kubuntu:** `sudo apt-get update && sudo apt-get -y install kubuntu-restricted-extras kubuntu-restricted-addons && sudo ldconfig && sudo dpkg --configure -a && sudo apt-get clean`
-* **Lubuntu:** `sudo apt-get update && sudo apt-get -y install lubuntu-restricted-extras lubuntu-restricted-addons && sudo ldconfig && sudo dpkg --configure -a && sudo apt-get clean`
-* **Ubuntu:** `sudo apt-get update && sudo apt-get -y install ubuntu-restricted-extras ubuntu-restricted-addons && sudo ldconfig && sudo dpkg --configure -a && sudo apt-get clean`
-* **Xubuntu:** `sudo apt-get update && sudo apt-get -y install xubuntu-restricted-extras xubuntu-restricted-addons && sudo ldconfig && sudo dpkg --configure -a && sudo apt-get clean`
-
-Vajadusel paigalda Synaptic:  
-`sudo apt-get update && sudo apt-get -y install synaptic && sudo ldconfig && sudo dpkg --configure -a && sudo apt-get clean` ja seadista:  
-* Üldist->Näita pakettide omadusi põhiaknas
-* Seaded->Eelistused->Failid->Kustuta allalaaditud paketid peale paigaldamist
-* Seaded->Eelistused->Failid->Ajalugu->Kustuta ajaloo failid, mis on vanemad kui 30 päeva
 
 
 ### Vanemakontroll
