@@ -263,7 +263,7 @@ Salvesta see saaleala.sh nimega ning käivita terminalis: `sudo sh saaleala.sh`
 ### Ikoone LXDE töölauale
 Mõned neist sobivad ka teistele töölauakeskkondadele. Siintoodud *.desktop failid on soovitav lisaks töölauale salvestada ka `~/.local/share/applications/` kataloogi. Kui soovitakse neid ka külalise kasutajale ja veel loomata kasutajatele siis `/etc/skel/Töölaud/` ja `/etc/skel/.local/share/applications/` kataloogi tuleks loodud ikoonid veel kopeerida.
 
-Tee kindlaks optilise seadme tähis: `cat /proc/sys/dev/cdrom/info`  
+Teha kindlaks optilise seadme tähis: `cat /proc/sys/dev/cdrom/info`  
 Siin näites on see _/dev/sr0_  
 
 _ava_optiline_seade.desktop_  
