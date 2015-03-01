@@ -51,6 +51,7 @@ ATI-AMD, nVidia puhul on Ubuntus [rakendus "Additional drivers"](http://askubunt
 
 3D-kiirenduse testimiseks paigaldame:  
 `sudo apt-get update && sudo apt-get -y install mesa-utils mesa-utils-extra && sudo ldconfig && sudo dpkg --configure -a && sudo apt-get clean`  
+
 Testimiseks saab terminali kirjutada nii enne kui pärast graafikakaardi tarkvara paigaldamist:
 * glxgears - üks põhilisemaid teste
 * glxdemo
