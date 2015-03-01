@@ -19,6 +19,13 @@ Salvesta, sulge ja käivita uuendamine:
 `sudo apt-get update && sudo apt-get -y dist-upgrade && sudo ldconfig && sudo dpkg --configure -a && sudo apt-get clean && sudo update-grub && sudo reboot`  
 Arvutile tehakse taaskäivitus kuna muuhulgas uuendati ära ka [tuum](http://et.wikipedia.org/wiki/Linux_%28tuum%29).
 
+### Vanade kernelite eemaldamine
+**NB! Seda teha siis kui juba töötatakse uusima kerneli pealt!**  
+Vaatame olemasolevaid kerneleid: `ls -l /boot`  
+Vaatame, mis kerneli pealt töötame: `uname -r`  
+Eemaldame vanad kernelid:  
+`dpkg -l 'linux-*' | sed '/^ii/!d;/'"$(uname -r | sed "s/\(.*\)-\([^0-9]\+\)/\1/")"'/d;s/^[^ ]* [^ ]* \([^ ]*\).*/\1/;/[0-9]/!d' | xargs sudo apt-get -y purge`
+
 ### Alglaadimise parameetrid
 * https://help.ubuntu.com/community/BootOptions
 * https://wiki.ubuntu.com/Kernel/KernelBootParameters
