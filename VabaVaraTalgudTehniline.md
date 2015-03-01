@@ -19,11 +19,11 @@ Salvesta, sulge ja käivita uuendamine:
 `sudo apt-get update && sudo apt-get -y dist-upgrade && sudo ldconfig && sudo dpkg --configure -a && sudo apt-get clean && sudo update-grub && sudo reboot`  
 Arvutile tehakse taaskäivitus kuna muuhulgas uuendati ära ka [tuum](http://et.wikipedia.org/wiki/Linux_%28tuum%29).
 
-### Vanade kernelite eemaldamine
-**NB! Seda teha siis kui juba töötatakse uusima kerneli pealt!** | [Allikas](https://ubuntugenius.wordpress.com/2011/01/08/ubuntu-cleanup-how-to-remove-all-unused-linux-kernel-headers-images-and-modules/)  
-Vaatame olemasolevaid kerneleid: `ls -l /boot`  
-Vaatame, mis kerneli pealt töötame: `uname -r`  
-Eemaldame vanad kernelid:  
+### Vanade tuumade eemaldamine
+**NB! Seda teha siis kui juba töötatakse uusima tuuma pealt!** | [Allikas](https://ubuntugenius.wordpress.com/2011/01/08/ubuntu-cleanup-how-to-remove-all-unused-linux-kernel-headers-images-and-modules/)  
+Vaatame olemasolevaid tuumi: `ls -l /boot`  
+Vaatame, millise tuuma pealt töötame: `uname -r`  
+Eemaldame vanad tuumad:  
 `dpkg -l 'linux-*' | sed '/^ii/!d;/'"$(uname -r | sed "s/\(.*\)-\([^0-9]\+\)/\1/")"'/d;s/^[^ ]* [^ ]* \([^ ]*\).*/\1/;/[0-9]/!d' | xargs sudo apt-get -y purge`
 
 ### Alglaadimise parameetrid
