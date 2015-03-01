@@ -141,3 +141,73 @@ _arvuti.desktop_
 `StartupNotify=true`  
 `Terminal=false`  
 `MimeType=x-directory/normal;inode/directory;`  
+
+_praht.desktop_  
+`#!/usr/bin/env xdg-open`  
+`[Desktop Entry]`  
+`Version=1.0`  
+`Name=Prügikast`  
+`Comment=Prügikast`  
+`Exec=pcmanfm trash:///`  
+`Terminal=false`  
+`X-MultipleArgs=false`  
+`Type=Application`  
+`Icon=gnome-stock-trash.svg`  
+`Categories=Application;Desktop;Filemanager`  
+`MimeType=text/html;text/xml;application/xhtml+xml;application/xml;application/vnd.mozilla.xul+xml;application/rss+xml;application/rdf+xml;image/gif;image/jpeg;image/png;`  
+`StartupWMClass=Pcmanfm`  
+`StartupNotify=true`  
+
+_mangi_audio.desktop_  
+`[Desktop Entry]`  
+`Name=Mängi heliplaati`  
+`Comment=Mängi heliplaati`  
+`Exec=vlc cdda:///dev/sr0`  
+`Terminal=false`  
+`Type=Application`  
+`Categories=AudioVideo;`  
+`Icon=vlc`  
+
+_mangi_DVD.desktop_  
+`[Desktop Entry]`  
+`Name=Mängi DVD-filmi`  
+`Comment=Mängi DVD-filmi`  
+`Exec=vlc dvd:///dev/sr0`  
+`Terminal=false`  
+`Type=Application`  
+`Categories=AudioVideo;`  
+`Icon=vlc`  
+
+_mangi_VCD.desktop_  
+`[Desktop Entry]`  
+`Name=Mängi VideoCD filmi`  
+`Comment=Mängi VideoCD filmi`  
+`Exec=vlc vcd:///dev/sr0`  
+`Terminal=false`  
+`Type=Application`  
+`Categories=AudioVideo;`  
+`Icon=vlc`  
+
+_randomwallpaper.desktop_  
+`[Desktop Entry]`  
+`Version=1.0`  
+`Name=Juhuvalikuga taustapilt`  
+`Comment=Vaheta juhuvalikuga taustapilti kaustast ~/Pildid/taustapildid - neid võib sinna ise lisada ja sealt eemaldada!`  
+`Exec=bash -c 'pcmanfm -w "$(find ~/Pildid/taustapildid -type f | shuf -n1)"'`  
+`Terminal=false`  
+`Type=Application`  
+`Categories=Utility;`  
+`Icon=wallpaper`  
+
+_sulge-arvuti.desktop_  
+`[Desktop Entry]`  
+`Type=Application`  
+`Icon=/usr/share/icons/Humanity/actions/48/stock_exit.svg`  
+`Name=Sulge arvuti`  
+`GenericName=Arvuti`  
+`Comment=Sulge arvuti`  
+`Categories=FileManager;Utility;Core;GTK;`  
+`Exec=/usr/bin/dbus-send --system --print-reply --dest="org.freedesktop.ConsoleKit" /org/freedesktop/ConsoleKit/Manager org.freedesktop.ConsoleKit.Manager.Stop`  
+`StartupNotify=true`  
+`Terminal=false`  
+`MimeType=x-directory/normal;inode/directory;`  
