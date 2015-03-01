@@ -41,7 +41,7 @@ Eemaldame vanad tuumad:
 `dpkg -l 'linux-*' | sed '/^ii/!d;/'"$(uname -r | sed "s/\(.*\)-\([^0-9]\+\)/\1/")"'/d;s/^[^ ]* [^ ]* \([^ ]*\).*/\1/;/[0-9]/!d' | xargs sudo apt-get -y purge`
 
 ### ID-kaarditarkvara Ubuntule ja selle sugulastele
-Toetatud on nii 32-bit kui 64-bit.  
+Toetatud on nii 32-bit kui 64-bit - https://installer.id.ee/?lang=est&os=linux  
 `wget https://installer.id.ee/media/install-scripts/install-esteid-ubuntu.sh && sudo sh install-esteid-ubuntu.sh && rm install-esteid-ubuntu.sh`  
 
 Vajadusel muuta ära distro nimi. Laadi skript alla: [kas otse](https://installer.id.ee/media/install-scripts/install-esteid-ubuntu.sh) või terminalis - `wget https://installer.id.ee/media/install-scripts/install-esteid-ubuntu.sh` ja ava lemmik tekstiredaktoriga.
