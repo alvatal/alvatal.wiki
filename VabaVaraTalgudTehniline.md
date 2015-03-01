@@ -53,3 +53,10 @@ Vt [artikkel aliased](http://viki.pingviin.org/Alias)
 `alias p='sudo apt-cache policy'`
 
 `alias f='sudo apt-get install -f'`
+
+### Bash'i seaded
+**nano ~/.basrc**
+
+`HISTFILESIZE=0`
+
+`force_color_prompt=yes`
