@@ -15,7 +15,7 @@ sudo nano /etc/apt/sources.list
 kui veel ei ole siis eemalda trellid järgmiste ridade eest:  
 `deb http://archive.canonical.com/ubuntu trusty partner`  
 `deb http://extras.ubuntu.com/ubuntu trusty main`  
-Salvesta, sulge ja käivita:  
+Salvesta, sulge ja käivita uuendamine:  
 `sudo apt-get update && sudo apt-get -y dist-upgrade && sudo ldconfig && sudo dpkg --configure -a && sudo apt-get clean`
 
 ### Alglaadimise parameetrid
