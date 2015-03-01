@@ -92,6 +92,6 @@ Tekitame varamu faili:
 ### Vanemakontroll
 Esmalt vaja luua 2 kasutajat, millest üks peab olema tavakasutaja õigustes - seda kasutajat saabki siis piirama hakata.
 
-[Varamu info](https://launchpad.net/~mjasnik/+archive/ubuntu/ppa)
+[Varamu info](https://launchpad.net/~mjasnik/+archive/ubuntu/ppa) | [Õpetus](http://www.omgubuntu.co.uk/2014/05/timekpr-restrict-computer-access-ubuntu)
 
 `sudo add-apt-repository -y ppa:mjasnik/ppa && sudo apt-get update && sudo apt-get install -y timekpr && sudo ldconfig && sudo dpkg --configure -a && sudo apt-get clean`
