@@ -19,7 +19,7 @@
 * [Ubuntu esmased programmid](https://github.com/alvatal/vabavaratalgud/wiki/Ubuntu-esmased-programmid)
 * [Google Hangout](https://github.com/alvatal/vabavaratalgud/wiki/Google-Hangout)
 * [Ubuntu mittevabad lisad](https://github.com/alvatal/vabavaratalgud/wiki/Ubuntu-mittevabad-lisad)
-* [Vanemakontroll](https://github.com/alvatal/vabavaratalgud/wiki/Vanemakontroll)
+* [Vanemakontroll (Debiani-põhised distrod)](https://github.com/alvatal/vabavaratalgud/wiki/Vanemakontroll-%28Debiani-p%C3%B5hised-distrod%29)
 * [Arvutiga töötamise tervishoid - Workrave](https://github.com/alvatal/vabavaratalgud/wiki/Workrave)
 * [Pilvekettad](https://github.com/alvatal/vabavaratalgud/wiki/Pilvekettad)
 * [Saaleala efektiivsus](https://github.com/alvatal/vabavaratalgud/wiki/Saaleala-efektiivsus)
