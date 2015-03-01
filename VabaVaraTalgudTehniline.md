@@ -36,23 +36,15 @@ Ava tekstiredaktor:
 Vt [artikkel aliased](http://viki.pingviin.org/Alias)
 
 
-`alias u='sudo apt-get update && sudo apt-get dist-upgrade'`
-
-`alias k='sudo ldconfig && sudo dpkg --configure -a && sudo apt-get clean'`
-
-`alias i='sudo apt-get install'`
-
-`alias o='sudo apt-cache search'`
-
-`alias n='sudo apt-cache show'`
-
-`alias e='sudo apt-get remove'`
-
-`alias ae='sudo apt-get autoremove'`
-
-`alias p='sudo apt-cache policy'`
-
-`alias f='sudo apt-get install -f'`
+`alias u='sudo apt-get update && sudo apt-get dist-upgrade'`  
+`alias k='sudo ldconfig && sudo dpkg --configure -a && sudo apt-get clean'`  
+`alias i='sudo apt-get install'`  
+`alias o='sudo apt-cache search'`  
+`alias n='sudo apt-cache show'`  
+`alias e='sudo apt-get remove'`  
+`alias ae='sudo apt-get autoremove'`  
+`alias p='sudo apt-cache policy'`  
+`alias f='sudo apt-get install -f'`  
 
 ### Bash'i seaded
 **nano ~/.basrc**
@@ -115,3 +107,14 @@ Programm tööhoolikutele - silmade tervise hoidmiseks. Tervislik on 45 min tö�
 [Allikas](https://help.ubuntu.com/community/SwapFaq). Optimeerime saaleala kasutust efektiivsemaks.
 * `sudo nano /etc/sysctl.conf`
 * lõppu lisa: `vm.swappiness=10`
+
+### Ikoone töölauale
+_ava_optiline_seade.desktop_  
+[Desktop Entry]
+Name=Ava optiline seade  
+Comment=Ava optiline seade  
+Exec=eject /dev/sr0  
+Terminal=false  
+Type=Application  
+Categories=AudioVideo;  
+Icon=drive-optical
