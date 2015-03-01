@@ -162,10 +162,11 @@ Paigalda:
 
 Automaatkäivituse lubamine Google Hangout'i jaoks:  
 * ava _Seaded_ ning _Süsteem_ all märgi linnuke valiku _Jätka taustarakenduste käitamist pärast Chromiumi sulgemist_ ees
+* kui on töölauakeskkonnal vastav lahendus olemas (vt [Ubuntu puhul](http://askubuntu.com/questions/48321/how-do-i-start-applications-automatically-on-login)) siis lisa selle kaudu `chromium-browser --no-startup-window`
 * ava lemmik tekstiredaktor ja kirjuta sinna sisse:  
 `[Desktop Entry]`  
 `Version=1.0`  
-`Name=Chromium Web Browser`  
+`Name=Chromium autostart`  
 `GenericName=Web Browser`  
 `Comment=Access the Internet`  
 `Exec=chromium-browser --no-startup-window`  
