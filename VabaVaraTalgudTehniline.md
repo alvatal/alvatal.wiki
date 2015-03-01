@@ -1,7 +1,7 @@
 ### Distro valik
 * [Estobuntu](http://estobuntu.org/allalaadimine) - ID-kaarditarkvara kohe kaasas
 * [Mageia](https://www.mageia.org/et/downloads/) - ID-kaarditarkvara kohe kaasas
-* [Ubuntu ja selle ametlikud versioonid](https://wiki.ubuntu.com/UbuntuFlavors) | [Ubuntu derivaadid](https://wiki.ubuntu.com/DerivativeTeam/Derivatives)
+* [Ubuntu](http://www.ubuntu.com/download/desktop) ja [selle ametlikud versioonid](https://wiki.ubuntu.com/UbuntuFlavors) | [Ubuntu derivaadid](https://wiki.ubuntu.com/DerivativeTeam/Derivatives)
 * [Linux Mint](http://www.linuxmint.com/download.php)
 * [Vaba Tarkvara Fondi poolt soovitatud Linuxi distrod](http://www.gnu.org/distros/free-distros.html)
 * Teisi valikuid: [distrowatch.com](http://distrowatch.com/) | [linux.com](http://www.linux.com/directory/Distributions/desktop)  
