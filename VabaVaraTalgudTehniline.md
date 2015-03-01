@@ -11,42 +11,9 @@
 * [Graafikakaardi tarkvara](https://github.com/alvatal/vabavaratalgud/wiki/Graafikakaardi-tarkvara)
 * [SIS graafikakaart](https://github.com/alvatal/vabavaratalgud/wiki/SIS-graafikakaart)
 * [Uusim LibreOffice](https://github.com/alvatal/vabavaratalgud/wiki/Uusim-LibreOffice)
-
-### Bash'i aliased
-Ava tekstiredaktor:
-* `leafpad ~/.bash_aliases` - graafiline (LXDE, XFCE)
-* `gedit ~/.bash_aliases` - graafiline (Gnome)
-* `kate ~/.bash_aliases` - graafiline (KDE)
-* `pluma ~/.bash_aliases` - graafiline (Mate)
-* `nano ~/.bash_aliases` - terminalis (F3 salvestab, F2 väljub)
-
-Vt [artikkel aliased](http://viki.pingviin.org/Alias)
-
-
-`alias u='sudo apt-get update && sudo apt-get dist-upgrade'`  
-`alias k='sudo ldconfig && sudo dpkg --configure -a && sudo apt-get clean'`  
-`alias i='sudo apt-get install'`  
-`alias o='sudo apt-cache search'`  
-`alias n='sudo apt-cache show'`  
-`alias e='sudo apt-get remove'`  
-`alias ae='sudo apt-get autoremove'`  
-`alias p='sudo apt-cache policy'`  
-`alias f='sudo apt-get install -f'`  
-
-### Bash'i seaded
-**nano ~/.basrc**
-
-`HISTFILESIZE=0`
-
-`force_color_prompt=yes`
-
-### Kell LXDE-s
-seaded  ~/.config/lxpanel/Lubuntu/panels/panel
-
-* kella vorming:  %A, %e.%B %Y %X
-* kohtspikri vorming: %A, %e.%B %Y
-
-[Allikas](https://help.ubuntu.com/community/Lubuntu/Documentation/CustomizingTheClock)
+* [Bash'i aliased](https://github.com/alvatal/vabavaratalgud/wiki/Bash-alias)
+* [Bash'i seaded](https://github.com/alvatal/vabavaratalgud/wiki/Bashi-seaded)
+* [Kell LXDE-s](https://github.com/alvatal/vabavaratalgud/wiki/LXDE-kella-seaded)
 
 ### Varamud
 * sudo add-apt-repository -y ppa:rvm/smplayer
