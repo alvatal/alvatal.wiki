@@ -29,6 +29,15 @@ Kui ei tööta uusima tuuma pealt siis käivita: `sudo update-grub && sudo reboo
 Eemaldame vanad tuumad:  
 `dpkg -l 'linux-*' | sed '/^ii/!d;/'"$(uname -r | sed "s/\(.*\)-\([^0-9]\+\)/\1/")"'/d;s/^[^ ]* [^ ]* \([^ ]*\).*/\1/;/[0-9]/!d' | xargs sudo apt-get -y purge`
 
+### Ikoonid töölauale
+Paigalda Ubuntu Tweak:  
+`sudo add-apt-repository -y ppa:tualatrix/ppa && sudo apt-get update && sudo apt-get -y install ubuntu-tweak`  
+Liigu: `Tweaks->Desktop icons`  
+
+### Fixubuntu
+https://fixubuntu.com/  
+`wget -q -O - https://fixubuntu.com/fixubuntu.sh | bash`  
+
 ### Monitor
 * http://viki.pingviin.org/Monitori_resolutsiooni_ja_sageduse_muutmine
 
