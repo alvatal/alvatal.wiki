@@ -1,11 +1,6 @@
 * [Distro valik](https://github.com/alvatal/vabavaratalgud/wiki/DistroValik)
 * [Linuxi paigaldamine talgutel](https://github.com/alvatal/vabavaratalgud/wiki/LinuxiPaigaldamineTalgutel)
-
-### Kettajaotiste tabel
-Mõnikord tekib probleem, et süsteem ei käivitu peale paigaldamist. Probleem võib olla [GPT](http://en.wikipedia.org/wiki/GUID_Partition_Table) tabelis. Selle tulemusena võib olla vajalik kettajaotiste uuesti tegemine teises arvutis. Näiteks programmi gParted abil luua MSDOS tüüpi kettajaotustabel ning ka vajaminevad kettajaotised ja need formaatida. Edasi paigaldada süsteem loodud kettajaotistele.  
-
-Olemasolevale Ubuntu Linuxile gParted'i paigaldamine:  
-`sudo apt-get update && sudo apt-get -y install gparted && sudo ldconfig && sudo dpkg --configure -a && sudo apt-get clean`
+* [GPT-probleem](https://github.com/alvatal/vabavaratalgud/wiki/GPT-probleem)
 
 ### Süsteemi esimene uuendamine peale paigaldamist
 Esmalt luba partnerite varamu:  
