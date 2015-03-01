@@ -42,6 +42,10 @@ _on kirjutatud_ `OPSYS=$(cat /etc/lsb-release | grep CODENAME= | sed -e 's/DISTR
 _kirjutada_ `OPSYS=trusty`  
 Siin "trusty" vastab Ubuntu 14.04 LTS ja selle baasil tehtud distro nimele. ID-kaardi baastarkvara 3.91 on toetatud veel ka Ubuntu 13.10 (saucy) kuid see Ubuntu versioon ei ole enam ametlikult toetatud ja on soovitav vahetada välja Ubuntu 14.04 LTS vastu. Võib testida ka teiste Debiani-põhiste distrotega - võib minna õnneks. [Vt ka kuidas koodnime leida](http://askubuntu.com/questions/450298/how-to-get-ubuntu-distributions-full-code-name)
 
+### Netipulk
+Kohe töötab näiteks [ZTE MF823](http://pingviin.org/ftopic9660.html).  
+[Otsi Pingviini Vikist sõna "huawei"](http://viki.pingviin.org/index.php?title=Eri%3ASearch&search=huawei&go=Mine), ["zte"](http://viki.pingviin.org/index.php?search=zte&ns0=1&title=Eri%3ASearch&fulltext=Search&fulltext=Otsi) või mis iganes modemi tootja nimi on.
+
 ### Ikoonid töölauale
 See on mõeldud Ubuntule. Lubuntu, Estobuntu jaoks on eraldi teema allpool. Paigalda [Ubuntu Tweak](http://ubuntu-tweak.com/):  
 `sudo add-apt-repository -y ppa:tualatrix/ppa && sudo apt-get update && sudo apt-get -y install ubuntu-tweak`  
