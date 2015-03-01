@@ -109,6 +109,8 @@ Programm tööhoolikutele - silmade tervise hoidmiseks. Tervislik on 45 min tö�
 * lõppu lisa: `vm.swappiness=10`
 
 ### Ikoone LXDE töölauale
+Mõned neist sobivad ka teistele töölauakeskkondadele.
+
 _ava_optiline_seade.desktop_  
 `[Desktop Entry]`  
 `Name=Ava optiline seade`  
@@ -141,6 +143,23 @@ _arvuti.desktop_
 `StartupNotify=true`  
 `Terminal=false`  
 `MimeType=x-directory/normal;inode/directory;`  
+
+_kodu.desktop_  
+`[Desktop Entry]`  
+`Type=Application`  
+`Icon=user-home`  
+`Name=Kodu`  
+`GenericName=Kodu`  
+`Comment=Kodukataloog`
+`Categories=FileManager;Utility;Core;GTK;`  
+`Exec=sh /etc/home.sh`  
+`StartupNotify=true`  
+`Terminal=false`  
+`MimeType=x-directory/normal;inode/directory;`  
+
+_/etc/home.sh_  
+`#!/bin/sh`  
+`pcmanfm ~`  
 
 _praht.desktop_  
 `#!/usr/bin/env xdg-open`  
