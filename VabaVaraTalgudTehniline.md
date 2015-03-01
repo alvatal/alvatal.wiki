@@ -72,6 +72,7 @@ seaded  ~/.config/lxpanel/Lubuntu/panels/panel
 ### Varamud
 * sudo add-apt-repository -y ppa:rvm/smplayer
 * sudo add-apt-repository -y ppa:otto-kesselgulasch/gimp
+* [sudo add-apt-repository -y ppa:mc3man/trusty-media](https://launchpad.net/~mc3man/+archive/ubuntu/trusty-media) - spetsiaalselt Ubuntu 14.04 LTS ja selle sugulaste jaoks
 
 ### libdvdcss
 impordime GPG-võtme:
