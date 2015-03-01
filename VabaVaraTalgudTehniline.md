@@ -25,7 +25,7 @@
 * [Saaleala efektiivsus](https://github.com/alvatal/vabavaratalgud/wiki/Saaleala-efektiivsus)
 * [Saaleala lisamine](https://github.com/alvatal/vabavaratalgud/wiki/Saaleala-lisamine) 
 * [LXDE ikoonid](https://github.com/alvatal/vabavaratalgud/wiki/LXDE-ikoonid)  
-* [EMHI ekraanividin](https://github.com/alvatal/vabavaratalgud/wiki/EMHI-ekraanividin)
+* [EMHI ekraanividin (Debiani-põhised distrod)](https://github.com/alvatal/vabavaratalgud/wiki/EMHI-ekraanividin-%28Debiani-p%C3%B5hised-distrod%29)
 * [Adobe Reader (Debiani-põhised distrod)](https://github.com/alvatal/vabavaratalgud/wiki/Adobe-Reader-%28Debiani-p%C3%B5hised-distrod%29)
 * [Numlock (Debiani-põhised distrod)](https://github.com/alvatal/vabavaratalgud/wiki/Numlock-%28Debiani-p%C3%B5hised-distrod%29)
 * [Toitenupp](https://github.com/alvatal/vabavaratalgud/wiki/Toitenupp)
