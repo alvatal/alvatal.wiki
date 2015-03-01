@@ -7,9 +7,9 @@ Teha:
 * Leida asjalik reaalajasuhtlusvahend koos heli ja videoülekande võimekusega (WebRTC?)
 * Täiendada Pingviini vikit asjaliku sisuga ning viidata sinna, näiteks kinnitatud toega riistvara mille kohta saab infot Tallinna Haridusameti piloodis kokku korjatud kogemusest
 
-**Ideed by Edmund:**
-Alvatali serverisse võiks tekitada sellise WebRTC-põhise suhtluse, mis hoiaks vestluste logisid, võimaldaks etteantud asukohta salvestada (kasvõi kohalikku masinasse, veebi ehk ka) ja toetaks videokonverentsi koos töölaua jagamisega. Vahendid ja funktsionaalsus on selleks väidetavalt olemas - http://www.webrtc.org/reference
-Siis on üks kindel aadress (nt info.alvatal.ee), mille kaudu suhelda saab. Piisaks vast ühest instantsist kus siis erinevaid kanaleid luua saab (juhatus, liikmed, erinevad projektid, Vaba Tarkvara Klubi, Estobuntu kanal, Pingviin.org kanal vms).
+### Ideed by Edmund
+Alvatali serverisse võiks tekitada sellise WebRTC-põhise suhtluse, mis hoiaks vestluste logisid, võimaldaks etteantud asukohta salvestada (kasvõi kohalikku masinasse, veebi ehk ka) ja toetaks videokonverentsi koos töölaua jagamisega. Vahendid ja funktsionaalsus on selleks väidetavalt olemas - http://www.webrtc.org/reference  
+Siis on üks kindel aadress (nt _info.alvatal.ee_), mille kaudu suhelda saab. Piisaks vast ühest instantsist kus siis erinevaid kanaleid luua saab (juhatus, liikmed, erinevad projektid, Vaba Tarkvara Klubi, Estobuntu kanal, Pingviin.org kanal vms).
 
 Võimalikke reaalaja suhtlusvahendeid
 * WebRTC-põhised:
@@ -27,4 +27,12 @@ Võimalikke reaalaja suhtlusvahendeid
 * [Google Hangout](https://plus.google.com/hangouts/active)
 * [Jitsi](https://jitsi.org/) - [FOSDEM 2015](https://fosdem.org/2015/) raames tuli uus versioon välja...
 * [Linphone](http://www.linphone.org/) (SIP'i klient), saab ka heli salvestada
-* [Tox](https://tox.im/) - soovitavalt qtox, vt [klientide võrdlust](https://wiki.tox.im/Clients#Features)
+* [Tox](https://tox.im/) - soovitavalt qtox
+
+### Tox
+[Binaarid](https://wiki.tox.im/Binaries) | [Klientide võrdlus](https://wiki.tox.im/Clients#Features)
+`sudo apt-key del 0C2E03A0`  
+`sudo sh -c 'echo "deb https://repo.tox.im/ nightly main" > /etc/apt/sources.list.d/tox.list'`  
+`wget -qO - https://repo.tox.im/pubkey.gpg | sudo apt-key add -`  
+`sudo apt-get -y install apt-transport-https`  
+`sudo apt-get -y install qtox` (veel on olemas ka qtox-unity pakett)
