@@ -1,7 +1,7 @@
 * [Distro valik](https://github.com/alvatal/vabavaratalgud/wiki/DistroValik)
 * [Linuxi paigaldamine talgutel](https://github.com/alvatal/vabavaratalgud/wiki/LinuxiPaigaldamineTalgutel)
 * [GPT-probleem](https://github.com/alvatal/vabavaratalgud/wiki/GPT-probleem)
-* [Esimene uuendamine](https://github.com/alvatal/vabavaratalgud/wiki/Esimene-uuendamine)
+* [Esimene uuendamine Ubuntus](https://github.com/alvatal/vabavaratalgud/wiki/Esimene-uuendamine-Ubuntus)
 * [Vanade tuumade eemaldamine (Ubuntu, Debian)](https://github.com/alvatal/vabavaratalgud/wiki/Vanade-tuumade-eemaldamine-%28Ubuntu,-Debian%29)
 * [ID-kaarditarkvara Ubuntule ja selle sugulastele](https://github.com/alvatal/vabavaratalgud/wiki/ID-kaarditarkvara-Ubuntule-ja-selle-sugulastele)
 * [Netipulk](https://github.com/alvatal/vabavaratalgud/wiki/Netipulk)
