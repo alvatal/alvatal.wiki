@@ -365,8 +365,9 @@ nano kiirklahvid: F3 salvestab, F2 väljub.
 
 ### Toitenupp
 Kui mingil põhjusel vaja arvuti sulgeda toitenupule vajutades.  
+Vajadusel luua eelnevalt kataloog: `sudo mkdir /etc/acpi/`  
 
-Avame: `sudo nano /etc/acpi/powerbtn.sh`
+Loome/avame faili: `sudo nano /etc/acpi/powerbtn.sh`
 
 faili sisuks kirjutada:
 `/sbin/shutdown -P now "Power button pressed"`
