@@ -43,6 +43,7 @@ _kirjutada_ `OPSYS=trusty`
 Siin "trusty" vastab Ubuntu 14.04 LTS ja selle baasil tehtud distro nimele. ID-kaardi baastarkvara 3.91 on toetatud veel ka Ubuntu 13.10 (saucy) kuid see Ubuntu versioon ei ole enam ametlikult toetatud ja on soovitav vahetada välja Ubuntu 14.04 LTS vastu. Võib testida ka teiste Debiani-põhiste distrotega - võib minna õnneks. [Vt ka kuidas koodnime leida](http://askubuntu.com/questions/450298/how-to-get-ubuntu-distributions-full-code-name)
 
 ### Netipulk
+[Elisa juhis netipulga seadistamiseks](https://www.elisa.ee/et/Eraklient/tugiinfo/artikkel/Internet/Mobiilne-internet-%28Mint%29/26).  
 Kohe töötab näiteks [ZTE MF823](http://pingviin.org/ftopic9660.html).  
 Otsi Pingviini Vikist sõna ["huawei"](http://viki.pingviin.org/index.php?title=Eri%3ASearch&search=huawei&go=Mine), ["zte"](http://viki.pingviin.org/index.php?search=zte&ns0=1&title=Eri%3ASearch&fulltext=Search&fulltext=Otsi) või mis iganes modemi tootja nimi on. Abi leiab ka [usb-modeswitch veebist](http://www.draisberghof.de/usb_modeswitch/).  
 **Huawei E3276 ühenduse loomine:**  
