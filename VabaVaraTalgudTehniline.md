@@ -88,3 +88,10 @@ Tekitame varamu faili:
 
 ### Esmased programmid
 `sudo apt-get update && sudo apt-get -y install libdvdcss2 vlc smplayer smtube smplayer-themes smplayer-skins smplayer-translations cups-pdf inkscape gimp gimp-data-extras chromium-browser chromium-browser-l10n chromium-codecs-ffmpeg-extra pepperflashplugin-nonfree && sudo ldconfig && sudo dpkg --configure -a && sudo apt-get clean`
+
+### Vanemakontroll
+Esmalt vaja luua 2 kasutajat, millest üks peab olema tavakasutaja õigustes - seda kasutajat saabki siis piirama hakata.
+
+[Varamu info](https://launchpad.net/~mjasnik/+archive/ubuntu/ppa)
+
+`sudo add-apt-repository -y ppa:mjasnik/ppa && sudo apt-get update && sudo apt-get install -y timekpr && sudo ldconfig && sudo dpkg --configure -a && sudo apt-get clean`
