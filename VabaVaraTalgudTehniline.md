@@ -142,7 +142,11 @@ Otsida kas siis Tarkvarakeskuse või ka Synaptic'u vahendusel sõna _restricted_
 * **Xubuntu:** `sudo apt-get update && sudo apt-get -y install xubuntu-restricted-extras xubuntu-restricted-addons && sudo ldconfig && sudo dpkg --configure -a && sudo apt-get clean`
 
 Vajadusel paigalda Synaptic:  
-`sudo apt-get update && sudo apt-get -y install synaptic && sudo ldconfig && sudo dpkg --configure -a && sudo apt-get clean`
+`sudo apt-get update && sudo apt-get -y install synaptic && sudo ldconfig && sudo dpkg --configure -a && sudo apt-get clean` ja seadista:  
+* Üldist->Näita pakettide omadusi põhiaknas
+* Seaded->Eelistused->Failid->Kustuta allalaaditud paketid peale paigaldamist
+* Seaded->Eelistused->Failid->Ajalugu->Kustuta ajaloo failid, mis on vanemad kui 30 päeva
+
 
 ### Vanemakontroll
 Esmalt vaja luua 2 kasutajat, millest üks peab olema tavakasutaja õigustes - seda kasutajat saabki siis piirama hakata. Saab piirata arvuti kasutusaega: ajavahemik sisselogimiseks (nt kl 7-21) ja kestvus kasutamiseks (nt 2 tundi) valitud ajavahemikus. Saab ka eraldi nädalapäevade kaupa määrata.
