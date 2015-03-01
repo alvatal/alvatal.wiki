@@ -91,16 +91,7 @@ seaded  ~/.config/lxpanel/Lubuntu/panels/panel
 * sudo apt-add-repository -y ppa:gnome3-team/gnome3
 
 ### libdvdcss
-impordime GPG-võtme:
-
-`wget -O - http://download.videolan.org/pub/debian/videolan-apt.asc|sudo apt-key add -`
-
-Tekitame varamu faili:
-`sudo nano /etc/apt/sources.list.d/libdvdcss.list`
-
-`deb http://download.videolan.org/pub/debian/stable/ /`
-
-`#deb-src http://download.videolan.org/pub/debian/stable/ /`
+`wget -qO - http://download.videolan.org/pub/debian/videolan-apt.asc | sudo apt-key add - && sudo sh -c 'echo "deb http://download.videolan.org/pub/debian/stable/ /" > /etc/apt/sources.list.d/libdvdcss.list && sudo apt-get update && sudo apt-get -y install libdvdcss2 && sudo ldconfig && sudo dpkg --configure -a && sudo apt-get clean`
 
 ### Esmased programmid
 `sudo apt-get update && sudo apt-get -y install libdvdcss2 vlc smplayer smtube smplayer-themes smplayer-skins smplayer-translations cups-pdf inkscape gimp gimp-data-extras chromium-browser chromium-browser-l10n chromium-codecs-ffmpeg-extra pepperflashplugin-nonfree skype && sudo ldconfig && sudo dpkg --configure -a && sudo apt-get clean`
