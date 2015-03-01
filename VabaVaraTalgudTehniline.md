@@ -15,7 +15,7 @@
 * [Bash'i seaded](https://github.com/alvatal/vabavaratalgud/wiki/Bashi-seaded)
 * [Kell LXDE-s](https://github.com/alvatal/vabavaratalgud/wiki/LXDE-kella-seaded)
 * [Varamud Ubuntule](https://github.com/alvatal/vabavaratalgud/wiki/Varamud-Ubuntule)
-* [Regioonidega DVD](https://github.com/alvatal/vabavaratalgud/wiki/Regioonidega-DVD)
+* [Regioonidega DVD (Debiani-põhised distrod)](https://github.com/alvatal/vabavaratalgud/wiki/Regioonidega-DVD-%28Debiani-p%C3%B5hised-distrod%29)
 * [Ubuntu esmased programmid](https://github.com/alvatal/vabavaratalgud/wiki/Ubuntu-esmased-programmid)
 * [Google Hangout](https://github.com/alvatal/vabavaratalgud/wiki/Google-Hangout)
 * [Ubuntu mittevabad lisad](https://github.com/alvatal/vabavaratalgud/wiki/Ubuntu-mittevabad-lisad)
