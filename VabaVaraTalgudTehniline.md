@@ -10,8 +10,8 @@ Palume paigaldada Linux järgmiselt:
 Oluline on /home eraldi kettaosale paigaldada, et pärast lihtsam oleks.
 
 ### Süsteemi esimene uuendamine peale paigaldamist
-Esmalt luba partnerite varamu.
-sudo nano /etc/apt/sources.list  
+Esmalt luba partnerite varamu:  
+`sudo nano /etc/apt/sources.list`  
 kui veel ei ole siis eemalda trellid järgmiste ridade eest:  
 `deb http://archive.canonical.com/ubuntu trusty partner`  
 `deb http://extras.ubuntu.com/ubuntu trusty main`  
