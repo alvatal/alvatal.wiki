@@ -27,15 +27,7 @@
 * [LXDE ikoonid](https://github.com/alvatal/vabavaratalgud/wiki/LXDE-ikoonid)  
 * [EMHI ekraanividin](https://github.com/alvatal/vabavaratalgud/wiki/EMHI-ekraanividin)
 * [Adobe Reader (Debiani-põhised distrod)](https://github.com/alvatal/vabavaratalgud/wiki/Adobe-Reader-%28Debiani-p%C3%B5hised-distrod%29)
-
-### numlock sisse
-Seda siis mõistlik vaid lauaarvutile sättida.  
-`sudo apt-get update && sudo apt-get -y install numlockx && sudo ldconfig && sudo dpkg --configure -a && sudo apt-get clean`  
-
-_sudo nano /etc/rc.local_  
-`/usr/bin/numlockx on`  
-`exit 0`  
-nano kiirklahvid: F3 salvestab, F2 väljub.
+* [Numlock (Debiani-põhised distrod)](https://github.com/alvatal/vabavaratalgud/wiki/Numlock-%28Debiani-p%C3%B5hised-distrod%29)
 
 ### Toitenupp
 Kui mingil põhjusel vaja arvuti sulgeda toitenupule vajutades.  
