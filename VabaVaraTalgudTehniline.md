@@ -14,18 +14,8 @@
 * [Bash'i aliased](https://github.com/alvatal/vabavaratalgud/wiki/Bash-alias)
 * [Bash'i seaded](https://github.com/alvatal/vabavaratalgud/wiki/Bashi-seaded)
 * [Kell LXDE-s](https://github.com/alvatal/vabavaratalgud/wiki/LXDE-kella-seaded)
-
-### Varamud
-* sudo add-apt-repository -y ppa:rvm/smplayer
-* sudo add-apt-repository -y ppa:otto-kesselgulasch/gimp
-* sudo add-apt-repository -y ppa:inkscape.dev/stable
-* sudo add-apt-repository -y ppa:mc3man/trusty-media - [spetsiaalselt Ubuntu 14.04 LTS ja selle sugulaste jaoks](https://launchpad.net/~mc3man/+archive/ubuntu/trusty-media)
-* sudo apt-add-repository -y ppa:ubuntu-x-swat/x-updates
-* sudo apt-add-repository -y ppa:gnome3-team/gnome3
-
-### libdvdcss
-Krüpteeritud (regioonidega) DVD-de mängimiseks.  
-`wget -qO - http://download.videolan.org/pub/debian/videolan-apt.asc | sudo apt-key add - && sudo sh -c 'echo "deb http://download.videolan.org/pub/debian/stable/ /" > /etc/apt/sources.list.d/libdvdcss.list && sudo apt-get update && sudo apt-get -y install libdvdcss2 && sudo ldconfig && sudo dpkg --configure -a && sudo apt-get clean`
+* [Varamud Ubuntule](https://github.com/alvatal/vabavaratalgud/wiki/Varamud-Ubuntule)
+* [Regioonidega DVD](https://github.com/alvatal/vabavaratalgud/wiki/Regioonidega-DVD)
 
 ### Esmased programmid
 Paigaldame igapäevaseks tegevuseks vajalikud programmid ja teeme taaskäivituse:  
