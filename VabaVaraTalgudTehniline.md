@@ -20,7 +20,7 @@
 * [Google Hangout](https://github.com/alvatal/vabavaratalgud/wiki/Google-Hangout)
 * [Ubuntu mittevabad lisad](https://github.com/alvatal/vabavaratalgud/wiki/Ubuntu-mittevabad-lisad)
 * [Vanemakontroll](https://github.com/alvatal/vabavaratalgud/wiki/Vanemakontroll)
-* [Silmade tervis - Workrave](https://github.com/alvatal/vabavaratalgud/wiki/Workrave)
+* [Arvutiga töötamise tervishoid - Workrave](https://github.com/alvatal/vabavaratalgud/wiki/Workrave)
 
 ### Pilvekettad
 * Dropbox `sudo apt-key adv --keyserver pgp.mit.edu --recv-keys 5044912E && sudo add-apt-repository "deb http://linux.dropbox.com/ubuntu $(lsb_release -sc) main" && sudo apt-get update && sudo apt-get install dropbox` | [Sõbralink konto tegemiseks](https://db.tt/hsjZQlJl)
