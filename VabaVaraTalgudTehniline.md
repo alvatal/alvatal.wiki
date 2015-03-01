@@ -137,6 +137,7 @@ Peale taaskäivitamist jõustub seadistus.
 Mõned neist sobivad ka teistele töölauakeskkondadele.
 
 Tee kindlaks optilise seadme tähis: `cat /proc/sys/dev/cdrom/info`  
+Siin näites on see /dev/sr0  
 
 _ava_optiline_seade.desktop_  
 `[Desktop Entry]`  
