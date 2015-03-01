@@ -1,14 +1,5 @@
 * [Distro valik](https://github.com/alvatal/vabavaratalgud/wiki/DistroValik)
-
-### Paigaldamine
-Palume paigaldada Linux järgmiselt:
-* swap = RAM (võiks olla ⩾4GB)
-* / umbes 10 GB (kui ruumi on ja soov lisatarkvara paigaldada siis ka rohkem)
-* /home ülejäänud kettaosa  
-Oluline on /home eraldi kettaosale paigaldada, et pärast lihtsam oleks.  
-Kui ei taha paigaldus käivituda siis vaata alglaadimise parameetreid:  
- * https://help.ubuntu.com/community/BootOptions
- * https://wiki.ubuntu.com/Kernel/KernelBootParameters
+* [Linuxi paigaldamine talgutel](https://github.com/alvatal/vabavaratalgud/wiki/LinuxiPaigaldamineTalgutel)
 
 ### Kettajaotiste tabel
 Mõnikord tekib probleem, et süsteem ei käivitu peale paigaldamist. Probleem võib olla [GPT](http://en.wikipedia.org/wiki/GUID_Partition_Table) tabelis. Selle tulemusena võib olla vajalik kettajaotiste uuesti tegemine teises arvutis. Näiteks programmi gParted abil luua MSDOS tüüpi kettajaotustabel ning ka vajaminevad kettajaotised ja need formaatida. Edasi paigaldada süsteem loodud kettajaotistele.  
