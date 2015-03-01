@@ -5,9 +5,11 @@
 Palume paigaldada Linux järgmiselt:
 * swap = RAM (võiks olla ⩾4GB)
 * / umbes 10 GB (kui ruumi on)
-* /home ülejäänud kettaosa
-
-Oluline on /home eraldi kettaosale paigaldada, et pärast lihtsam oleks.
+* /home ülejäänud kettaosa  
+Oluline on /home eraldi kettaosale paigaldada, et pärast lihtsam oleks.  
+Kui ei taha paigaldus käivituda siis vaata alglaadimise parameetreid:  
+* https://help.ubuntu.com/community/BootOptions
+* https://wiki.ubuntu.com/Kernel/KernelBootParameters
 
 ### Süsteemi esimene uuendamine peale paigaldamist
 Esmalt luba partnerite varamu:  
@@ -26,10 +28,6 @@ Vaatame, millise tuuma pealt töötame: `uname -r`
 Kui ei tööta uusima tuuma pealt siis käivita: `sudo update-grub && sudo reboot`  
 Eemaldame vanad tuumad:  
 `dpkg -l 'linux-*' | sed '/^ii/!d;/'"$(uname -r | sed "s/\(.*\)-\([^0-9]\+\)/\1/")"'/d;s/^[^ ]* [^ ]* \([^ ]*\).*/\1/;/[0-9]/!d' | xargs sudo apt-get -y purge`
-
-### Alglaadimise parameetrid
-* https://help.ubuntu.com/community/BootOptions
-* https://wiki.ubuntu.com/Kernel/KernelBootParameters
 
 ### Monitor
 * http://viki.pingviin.org/Monitori_resolutsiooni_ja_sageduse_muutmine
