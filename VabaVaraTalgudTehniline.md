@@ -10,7 +10,7 @@
 * [Monitori resolutsioon ja sageduse muutmine](http://viki.pingviin.org/Monitori_resolutsiooni_ja_sageduse_muutmine)
 * [Graafikakaardi tarkvara](https://github.com/alvatal/vabavaratalgud/wiki/Graafikakaardi-tarkvara)
 * [SIS graafikakaart](https://github.com/alvatal/vabavaratalgud/wiki/SIS-graafikakaart)
-* [Uusim LibreOffice](https://github.com/alvatal/vabavaratalgud/wiki/Uusim-LibreOffice)
+* [Uusim LibreOffice (Debiani-põhised distrod)](https://github.com/alvatal/vabavaratalgud/wiki/Uusim-LibreOffice-%28Debiani-p%C3%B5hised-distrod%29)
 * [Bash'i aliased](https://github.com/alvatal/vabavaratalgud/wiki/Bash-alias)
 * [Bash'i seaded](https://github.com/alvatal/vabavaratalgud/wiki/Bashi-seaded)
 * [Kell LXDE-s](https://github.com/alvatal/vabavaratalgud/wiki/LXDE-kella-seaded)
