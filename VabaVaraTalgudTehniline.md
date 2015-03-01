@@ -44,7 +44,7 @@ Eemaldame vanad tuumad:
 Toetatud on nii 32-bit kui 64-bit.  
 `wget https://installer.id.ee/media/install-scripts/install-esteid-ubuntu.sh && sudo sh install-esteid-ubuntu.sh && rm install-esteid-ubuntu.sh`  
 
-Vajadusel muuta ära distro nimi. Laadi skript alla `wget https://installer.id.ee/media/install-scripts/install-esteid-ubuntu.sh` ja ava lemmik tekstiredaktoriga.
+Vajadusel muuta ära distro nimi. Laadi skript alla: [kas otse](https://installer.id.ee/media/install-scripts/install-esteid-ubuntu.sh) või terminalis - `wget https://installer.id.ee/media/install-scripts/install-esteid-ubuntu.sh` ja ava lemmik tekstiredaktoriga.
 
 Skripti alguses siis vaja muuta (rida 5):  
 _on kirjutatud_ `OPSYS=$(cat /etc/lsb-release | grep CODENAME= | sed -e 's/DISTRIB_CODENAME=//')`  
