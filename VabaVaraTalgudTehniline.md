@@ -9,12 +9,7 @@
 * [Privaatsuse taastamine Ubuntus (Fixubuntu)](https://github.com/alvatal/vabavaratalgud/wiki/Fixubuntu)
 * [Monitori resolutsioon ja sageduse muutmine](http://viki.pingviin.org/Monitori_resolutsiooni_ja_sageduse_muutmine)
 * [Graafikakaardi tarkvara](https://github.com/alvatal/vabavaratalgud/wiki/Graafikakaardi-tarkvara)
-
-### SIS graafikakaart
-`wget http://pingviin.org/talgud/sis-graafika.txt -O sis-graafika.sh && sudo bash sis-graafika.sh`  
-või:  
-`sed -i "s/splash/splash xforcevesa/g" /etc/default/grub && sudo update-grub && sudo mkdir /etc/X11/xorg.conf.d && sudo echo 'Section "Device"' > /etc/X11/xorg.conf.d/20-vesa.conf && sudo echo 'Identifier "My GPU"' >> /etc/X11/xorg.conf.d/20-vesa.conf && sudo echo 'Driver "vesa"' >> /etc/X11/xorg.conf.d/20-vesa.conf && sudo echo 'EndSection' >> /etc/X11/xorg.conf.d/20-vesa.conf`
-
+* [SIS graafikakaart](https://github.com/alvatal/vabavaratalgud/wiki/SIS-graafikakaart)
 
 ### LibreOffice
 `sudo add-apt-repository -y ppa:libreoffice/ppa && sudo apt-get update && sudo apt-get -y dist-upgrade && sudo apt-get -y install libreoffice libreoffice-help-et libreoffice-l10n-et libreoffice-nlpsolver libreoffice-ogltrans libreoffice-presentation-minimizer libreoffice-report-builder libreoffice-style-galaxy libreoffice-templates && sudo apt-get -y remove libreoffice-style-tango && sudo ldconfig && sudo dpkg --configure -a && sudo apt-get clean`
