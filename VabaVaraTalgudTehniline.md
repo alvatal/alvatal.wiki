@@ -1,7 +1,7 @@
 ### Distro valik
 * [Estobuntu](http://estobuntu.org/allalaadimine) - ID-kaarditarkvara kohe kaasas
 * [Mageia](https://www.mageia.org/et/) - ID-kaarditarkvara kohe kaasas
-* [Ubuntu](https://wiki.ubuntu.com/UbuntuFlavors)
+* [Ubuntu ja selle ametlikud versioonid](https://wiki.ubuntu.com/UbuntuFlavors) | [Ubuntu derivaadid](https://wiki.ubuntu.com/DerivativeTeam/Derivatives)
 * Teisi valikuid: [distrowatch.com](http://distrowatch.com/) | [linux.com](http://www.linux.com/directory/Distributions/desktop)  
 Soovitav on valida Estobuntu või Mageia kus ID-kaarditarkvara kohe kaasas on. Kui on soov midagi muud paigaldada siis oluline on, et selle eripäradega toime tullakse.
 
