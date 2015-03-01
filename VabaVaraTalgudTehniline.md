@@ -6,6 +6,7 @@
 * [Vaba Tarkvara Fondi poolt soovitatud Linuxi distrod](http://www.gnu.org/distros/free-distros.html)
 * Teisi valikuid: [distrowatch.com](http://distrowatch.com/) | [linux.com](http://www.linux.com/directory/Distributions/desktop)  
 Soovitav on valida Estobuntu või Mageia kus ID-kaarditarkvara kohe kaasas on. Kui on soov midagi muud paigaldada siis oluline on, et selle eripäradega toime tullakse.
+* [ülevaade 2015 aasta soovitustest distrote osas](http://www.linux.com/news/software/applications/810295-the-top-11-best-linux-distros-for-2015)
 
 ### Paigaldamine
 Palume paigaldada Linux järgmiselt:
