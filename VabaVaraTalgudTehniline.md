@@ -112,6 +112,6 @@ Programm tööhoolikutele - silmade tervise hoidmiseks. Tervislik on 45 min tö�
 * [Teisi pilvekettaid](http://free-online-backup-services.com/)
 
 ### Saaleala
-[Allikas](https://help.ubuntu.com/community/SwapFaq)
+[Allikas](https://help.ubuntu.com/community/SwapFaq). Optimeerime saaleala kasutust efektiivsemaks.
 * `sudo nano /etc/sysctl.conf`
 * lõppu lisa: `vm.swappiness=10`
