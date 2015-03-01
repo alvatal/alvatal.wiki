@@ -35,9 +35,9 @@ Eemaldame vanad tuumad:
 
 ### ID-kaarditarkvara Ubuntule ja selle sugulastele
 `wget https://installer.id.ee/media/install-scripts/install-esteid-ubuntu.sh && sudo sh install-esteid-ubuntu.sh && rm install-esteid-ubuntu.sh`  
-Vajadusel muuta ära distro nimi skripti alguses (rida 5):
-on kirjutatud `OPSYS=$(cat /etc/lsb-release | grep CODENAME= | sed -e 's/DISTRIB_CODENAME=//')`
-kirjutada `OPSYS=trusty`  
+Vajadusel muuta ära distro nimi skripti alguses (rida 5):  
+_on kirjutatud_ `OPSYS=$(cat /etc/lsb-release | grep CODENAME= | sed -e 's/DISTRIB_CODENAME=//')`
+_kirjutada_ `OPSYS=trusty`  
 Siin "trusty" vastab Ubuntu 14.04 LTS ja selle baasil tehtud distro nimele. ID-kaardi baastarkvara 3.91 on toetatud veel ka Ubuntu 13.10 (saucy) kuid see Ubuntu versioon ei ole enam ametlikult toetatud ja on soovitav vahetada välja Ubuntu 14.04 LTS vastu. [Vt ka kuidas koodnime leida](http://askubuntu.com/questions/450298/how-to-get-ubuntu-distributions-full-code-name)
 
 ### Ikoonid töölauale
