@@ -25,10 +25,7 @@
 * [Saaleala efektiivsus](https://github.com/alvatal/vabavaratalgud/wiki/Saaleala-efektiivsus)
 * [Saaleala lisamine](https://github.com/alvatal/vabavaratalgud/wiki/Saaleala-lisamine) 
 * [LXDE ikoonid](https://github.com/alvatal/vabavaratalgud/wiki/LXDE-ikoonid)  
-
-### EMHI ekraanividin
-http://www.ubuntuupdates.org/ppa/screenlets_stable  
-`sudo add-apt-repository -y ppa:screenlets/ppa && sudo apt-get update && sudo apt-get -y install emhi-screenlet && sudo ldconfig && sudo dpkg --configure -a && sudo apt-get clean`
+* [EMHI ekraanividin](https://github.com/alvatal/vabavaratalgud/wiki/EMHI-ekraanividin)
 
 ### Adobe Reader
 Seda enam edasi ei arendata - seega on turvarisk. Samas esineb PDF-faile, mida kuidagi muud moodi avatud ei saa.  
