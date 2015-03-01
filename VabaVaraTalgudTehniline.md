@@ -7,10 +7,7 @@
 * [Netipulk](https://github.com/alvatal/vabavaratalgud/wiki/Netipulk)
 * [Ikoonid Ubuntu töölauale](https://github.com/alvatal/vabavaratalgud/wiki/Ikoonid-Ubuntu-t%C3%B6%C3%B6lauale)
 * [Privaatsuse taastamine Ubuntus (Fixubuntu)](https://github.com/alvatal/vabavaratalgud/wiki/Fixubuntu)
-
-
-### Monitor
-* http://viki.pingviin.org/Monitori_resolutsiooni_ja_sageduse_muutmine
+* [Monitori resolutsioon ja sageduse muutmine](http://viki.pingviin.org/Monitori_resolutsiooni_ja_sageduse_muutmine)
 
 ### Graafikakaardi tarkvara
 Vaatame, mis graafikakaart on ja millise juhtprogrammiga töötab:  
