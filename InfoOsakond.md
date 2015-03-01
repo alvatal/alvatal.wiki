@@ -31,6 +31,8 @@ Võimalikke reaalaja suhtlusvahendeid
 
 ### Tox
 [Binaarid](https://wiki.tox.im/Binaries) | [Klientide võrdlus](https://wiki.tox.im/Clients#Features)  
+Saab teha vestlusgruppe, faile vahetada, toimib heli- ja videovestlus.  
+Esimesel käivitamisel tekitab ID, mis salvestub ~/.config/tox/ kausta - seda kausta tuleb siis pilveketta kaudu näiteks varundada, et säiliks sama ID ja sõprade nimekiri.  
 `sudo apt-key del 0C2E03A0`  
 `sudo sh -c 'echo "deb https://repo.tox.im/ nightly main" > /etc/apt/sources.list.d/tox.list'`  
 `wget -qO - https://repo.tox.im/pubkey.gpg | sudo apt-key add -`  
