@@ -27,3 +27,5 @@ Talgujuht registreerib talgud [teemeara.ee](http://teemeara.ee/talgujuhile) kesk
 http://www.teemeara.ee/uudised/vabavara-talgud-3-mail
 
 Ootan abilisi - soov oleks igas maakonnas oma kontaktisik kes kohapeal korraldab - nii oli see ka 2014 (vt [2014.a. arhiiv](http://talgud.teemeara.ee/events/archive?utf8=%E2%9C%93&county=&municipality=&event_type=&language_code=&event_code=&manager_name=&keyword=vabavara&year=2014)).
+
+Abi oleks palunud ka talgute tunnusgraafika kujundamisel.
