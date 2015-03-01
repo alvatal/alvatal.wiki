@@ -50,7 +50,7 @@ Kui on Inteli graafikakaart siis [tarkvara leiab siit](https://01.org/linuxgraph
 ATI-AMD, nVidia puhul on Ubuntus [rakendus "Additional drivers"](http://askubuntu.com/questions/47506/how-do-i-install-additional-drivers).
 
 3D-kiirenduse testimiseks paigaldame:  
-`sudo apt-get update && sudo apt-get -y install mesa-utils && sudo ldconfig && sudo dpkg --configure -a && sudo apt-get clean`  
+`sudo apt-get update && sudo apt-get -y install mesa-utils mesa-utils-extra && sudo ldconfig && sudo dpkg --configure -a && sudo apt-get clean`  
 Testimiseks saab terminali kirjutada nii enne kui pärast graafikakaardi tarkvara paigaldamist:
 * glxgears - üks põhilisemaid teste
 * glxdemo
