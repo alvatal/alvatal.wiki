@@ -44,7 +44,7 @@ Siin "trusty" vastab Ubuntu 14.04 LTS ja selle baasil tehtud distro nimele. ID-k
 
 ### Netipulk
 Kohe töötab näiteks [ZTE MF823](http://pingviin.org/ftopic9660.html).  
-[Otsi Pingviini Vikist sõna "huawei"](http://viki.pingviin.org/index.php?title=Eri%3ASearch&search=huawei&go=Mine), ["zte"](http://viki.pingviin.org/index.php?search=zte&ns0=1&title=Eri%3ASearch&fulltext=Search&fulltext=Otsi) või mis iganes modemi tootja nimi on.
+Otsi Pingviini Vikist sõna ["huawei"](http://viki.pingviin.org/index.php?title=Eri%3ASearch&search=huawei&go=Mine), ["zte"](http://viki.pingviin.org/index.php?search=zte&ns0=1&title=Eri%3ASearch&fulltext=Search&fulltext=Otsi) või mis iganes modemi tootja nimi on.
 
 ### Ikoonid töölauale
 See on mõeldud Ubuntule. Lubuntu, Estobuntu jaoks on eraldi teema allpool. Paigalda [Ubuntu Tweak](http://ubuntu-tweak.com/):  
