@@ -5,6 +5,7 @@
 * [Linux Mint](http://www.linuxmint.com/download.php)
 * [Elementary OS](http://elementary.io/): [viimane stabiilne](http://sourceforge.net/projects/elementaryos/files/stable/) | [beta](http://sourceforge.net/projects/elementaryos/files/unstable/)
 * [openSUSE](http://software.opensuse.org/)
+* [Arch Linux](https://www.archlinux.org/download/)
 * [Vaba Tarkvara Fondi poolt soovitatud Linuxi distrod](http://www.gnu.org/distros/free-distros.html)
 * Teisi valikuid: [distrowatch.com](http://distrowatch.com/) | [linux.com](http://www.linux.com/directory/Distributions/desktop)  
 Soovitav on valida Estobuntu või Mageia kus ID-kaarditarkvara kohe kaasas on. Kui on soov midagi muud paigaldada siis oluline on, et selle eripäradega toime tullakse.
