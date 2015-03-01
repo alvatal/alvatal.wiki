@@ -42,6 +42,12 @@ https://fixubuntu.com/
 ### Monitor
 * http://viki.pingviin.org/Monitori_resolutsiooni_ja_sageduse_muutmine
 
+### Graafika
+Vaatame, mis graafikakaart on:  
+`lspci -vnnn | grep VGA`  
+Kui on Intel siis [tarkvara leiab siit](https://01.org/linuxgraphics/downloads)
+ATI-AMD, nVidia puhul on Ubuntus [rakendus "Additional drivers"](http://askubuntu.com/questions/47506/how-do-i-install-additional-drivers)
+
 ### LibreOffice
 `sudo add-apt-repository -y ppa:libreoffice/ppa && sudo apt-get update && sudo apt-get -y dist-upgrade && sudo apt-get -y install libreoffice libreoffice-help-et libreoffice-l10n-et libreoffice-nlpsolver libreoffice-ogltrans libreoffice-presentation-minimizer libreoffice-report-builder libreoffice-style-galaxy libreoffice-templates && sudo apt-get -y remove libreoffice-style-tango && sudo ldconfig && sudo dpkg --configure -a && sudo apt-get clean`
 
