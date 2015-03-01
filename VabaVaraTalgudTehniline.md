@@ -110,34 +110,34 @@ Programm tööhoolikutele - silmade tervise hoidmiseks. Tervislik on 45 min tö�
 
 ### Ikoone LXDE töölauale
 _ava_optiline_seade.desktop_  
-[Desktop Entry]  
-Name=Ava optiline seade  
-Comment=Ava optiline seade  
-Exec=eject /dev/sr0  
-Terminal=false  
-Type=Application  
-Categories=AudioVideo;  
-Icon=drive-optical  
+`[Desktop Entry]`  
+`Name=Ava optiline seade`  
+`Comment=Ava optiline seade`  
+`Exec=eject /dev/sr0`  
+`Terminal=false`  
+`Type=Application`  
+`Categories=AudioVideo;`  
+`Icon=drive-optical`  
 
 _sulge_optiline_seade.desktop_  
-[Desktop Entry]  
-Name=Sulge optiline seade  
-Comment=Sulge optiline seade  
-Exec=eject -t /dev/sr0  
-Terminal=false  
-Type=Application  
-Categories=AudioVideo;  
-Icon=drive-optical  
+`[Desktop Entry]`  
+`Name=Sulge optiline seade`  
+`Comment=Sulge optiline seade`  
+`Exec=eject -t /dev/sr0`  
+`Terminal=false`  
+`Type=Application`  
+`Categories=AudioVideo;`  
+`Icon=drive-optical`  
 
 _arvuti.desktop_  
-[Desktop Entry]  
-Type=Application  
-Icon=computer  
-Name=Arvuti  
-GenericName=Arvuti  
-Comment=Arvuti  
-Categories=FileManager;Utility;Core;GTK;  
-Exec=pcmanfm computer:///  
-StartupNotify=true  
-Terminal=false  
-MimeType=x-directory/normal;inode/directory;  
+`[Desktop Entry]`  
+`Type=Application`  
+`Icon=computer`  
+`Name=Arvuti`  
+`GenericName=Arvuti`  
+`Comment=Arvuti`  
+`Categories=FileManager;Utility;Core;GTK;`  
+`Exec=pcmanfm computer:///`  
+`StartupNotify=true`  
+`Terminal=false`  
+`MimeType=x-directory/normal;inode/directory;`  
