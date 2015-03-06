@@ -13,4 +13,4 @@ Teemad:
  - tugiteenus liikmete poolt (eriti, mis puudutab talgute- vms üritustejärgset toe pakkumist - valmisolek) + liikmete veebid panna viitama alvatal.ee peale
  - küsimused-vastused-ettepanekud
   - Alvatal eksperdina konsulteerima projekte (tasustatav) - http://www.kysk.ee/konsultantide-andmebaas
- - osalemine Mindtrek Openmind konverentsil Tamperes - http://www.mindtrek.org/2015/
+ - osalemine Mindtrek Openmind konverentsil Tamperes - http://www.mindtrek.org/2015/ - ideede pakkumine kuni 16.03.2015
