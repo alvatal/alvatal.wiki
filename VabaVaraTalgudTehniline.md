@@ -1,4 +1,5 @@
 * [Distro valik](https://github.com/alvatal/vabavaratalgud/wiki/DistroValik)
+* [Vabavaratalgute argumenteerimine](https://github.com/alvatal/vabavaratalgud/wiki/VabaVaraTalguteArgumenteerimine)
 * [Linuxi paigaldamine talgutel](https://github.com/alvatal/vabavaratalgud/wiki/LinuxiPaigaldamineTalgutel)
 * [GPT-probleem](https://github.com/alvatal/vabavaratalgud/wiki/GPT-probleem)
 * [Esimene uuendamine Ubuntus](https://github.com/alvatal/vabavaratalgud/wiki/Esimene-uuendamine-Ubuntus)
