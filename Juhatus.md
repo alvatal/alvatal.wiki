@@ -25,5 +25,9 @@ NB! Juhatuse liikmed on teadlikud (vähemalt) järgmistest [MTÜS](https://www.r
 * juhatus@alvatal.ee
 
 
+## Kodukord
+* Suheldes teiste osapooltega MTÜ juhatuse esindajana lisab e-kirja Cc (erandkorras Bcc) väljale juhatus@alvatal.ee aadressi
+
+
 ## Koosolekud
 * [[KoosolekuteMemod]]
