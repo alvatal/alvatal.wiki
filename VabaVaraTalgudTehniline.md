@@ -1,3 +1,7 @@
+Lähemalt Vabavaratalgute wikis:
+
+https://github.com/alvatal/vabavaratalgud/wiki/Tehniline
+
 * [Distro valik](https://github.com/alvatal/vabavaratalgud/wiki/DistroValik)
 * [Vabavaratalgute argumenteerimine](https://github.com/alvatal/vabavaratalgud/wiki/VabaVaraTalguteArgumenteerimine)
 * [Linuxi paigaldamine talgutel](https://github.com/alvatal/vabavaratalgud/wiki/LinuxiPaigaldamineTalgutel)
