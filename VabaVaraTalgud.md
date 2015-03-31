@@ -3,8 +3,9 @@
 * leia ruum kus talgud läbi viia - uuri kohalikest haridusasutustest, kultuurimajast vms kus on suuremad ruumid
 * [registreeri talgud siin](http://teemeara.ee/talgujuhile) ja vaata ka [näidist](http://talgud.teemeara.ee/events/vabavaratalgud-rapla-1)
 * tee reklaami oma talgule - näiteks [vabavara Facebooki grupis](https://www.facebook.com/groups/vabatarkvara/) jt sotsiaalvõrkudes, oma firma veebis, saada isiklikele kontaktidele, pane üles kohalikes haridusasutustes, kauplustes jm avalikes kohtades kus inimesi rohkem liigub jne
-* vii talgud läbi - tee talgute käigus ka pilte ja võib ka videosid teha
+* vii talgud läbi - tee talgute käigus ka pilte ja võib ka videosid teha - need paneme hiljem ühte kohta üles. Leia endale sobiv pilveketas ja saada talgul salvestatud pildi- ja videomaterjali link
 * võimalus talgu ajal ka harivat infot anda talgulistele - näiteks õpetada paigaldatavat Linuxit kasutama (esmased juhised), tutvustada ka oma firmat kes hiljem Linuxi toega aitab ja jagada oma firma kontaktandmeid ka talgulistele.
+* anna talgu kohta ka [tagasisidet](http://goo.gl/forms/07ZhTgfUEj)
 
 Talgujuhile saadetakse ka pakk ja vaja läheb üldiselt paigaldusmeediat - USB-mälupulgad, DVD-plaadid kus peal Linux, mida paigaldama hakatakse. Ka võrguühendus on hea tagada kuid on soovitav lasta talgule tulijal ka endal kaasa võtta näiteks mobiilne internet, WiFi pulk vms.
 
