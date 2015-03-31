@@ -2,6 +2,7 @@ Lähemalt Vabavaratalgute wikis:
 
 https://github.com/alvatal/vabavaratalgud/wiki/Tehniline
 
+* [Abi peale talguid](https://github.com/alvatal/vabavaratalgud/wiki/Abi)
 * [Distro valik](https://github.com/alvatal/vabavaratalgud/wiki/DistroValik)
 * [Ülevaade riistvarast](https://github.com/alvatal/vabavaratalgud/wiki/Riistvara-info)
 * [Vabavaratalgute argumenteerimine](https://github.com/alvatal/vabavaratalgud/wiki/VabaVaraTalguteArgumenteerimine)
