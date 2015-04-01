@@ -5,6 +5,7 @@ https://github.com/alvatal/vabavaratalgud/wiki/Tehniline
 * [Abi peale talguid](https://github.com/alvatal/vabavaratalgud/wiki/Abi)
 * [Distro valik](https://github.com/alvatal/vabavaratalgud/wiki/DistroValik)
 * [Ülevaade riistvarast](https://github.com/alvatal/vabavaratalgud/wiki/Riistvara-info)
+* [Alglaaditava USB-pulga tegemine](https://github.com/alvatal/vabavaratalgud/wiki/Alglaaditava-USB-pulga-tegemine)
 * [Vabavaratalgute argumenteerimine](https://github.com/alvatal/vabavaratalgud/wiki/VabaVaraTalguteArgumenteerimine)
 * [Linuxi paigaldamine talgutel](https://github.com/alvatal/vabavaratalgud/wiki/LinuxiPaigaldamineTalgutel)
 * [GPT-probleem](https://github.com/alvatal/vabavaratalgud/wiki/GPT-probleem)
