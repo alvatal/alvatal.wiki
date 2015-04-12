@@ -9,7 +9,7 @@
 
 Talgujuhile saadetakse ka pakk ja vaja läheb üldiselt paigaldusmeediat - USB-mälupulgad, DVD-plaadid kus peal Linux, mida paigaldama hakatakse. Ka võrguühendus on hea tagada kuid on soovitav lasta talgule tulijal ka endal kaasa võtta näiteks mobiilne internet, WiFi pulk vms.
 
-[2015.aastaks registreeritud talgud](http://talgud.teemeara.ee/events?utf8=%E2%9C%93&county=&municipality=&event_type=&language_code=&event_range=all&event_code=&manager_name=&keyword=vabavara+2015)
+[2015.aastaks registreeritud talgud](http://talgud.teemeara.ee/events?keyword=vabavaratalgud)
 
 ## Pikemalt
 - Teeme Ära!: <http://www.teemeara.ee/et>
