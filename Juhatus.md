@@ -19,7 +19,7 @@ NB! Juhatuse liikmed on teadlikud (vähemalt) järgmistest [MTÜS](https://www.r
 * Edmund Laugasson - @edmundlaugasson
 * Laur Mõtus - 
 * Martin Paljak - @martinpaljak
-* Lauri Võsandi - @v6sa
+* Lauri Võsandi - @laurivosandi
 
 ## Kontakt
 * juhatus@alvatal.ee
