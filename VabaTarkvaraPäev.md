@@ -8,3 +8,6 @@ Info koguneb SFD (Software Freedom Day) wikisse. Otsida aastate kaupa:
 * http://wiki.softwarefreedomday.org/2014/Estonia/
 * http://wiki.softwarefreedomday.org/2015/Estonia/
 * jne.
+
+
+https://github.com/alvatal/vabatarkvarapaev/wiki
