@@ -16,4 +16,4 @@ Info koguneb SFD (Software Freedom Day) wikisse. Otsida aastate kaupa:
 * http://wiki.softwarefreedomday.org/2015/Estonia/
 * jne.
 
-Kui siin on kava paigas siis tuleb panna lisaks eesti keelele ka inglise keeles (või siis ainult inglise keeles) see ka SFD wikisse. Kui enne ei jõua siis vähemalt peale üritust.
+Kui siin on kava paigas siis tuleb panna lisaks eesti keelele ka inglise keeles (või siis ainult inglise keeles) see ka SFD wikisse. Kui enne ei jõua siis vähemalt peale üritust. SFD wiki on ka kõigile ligipääsetav nagu GitHub
