@@ -3,9 +3,9 @@
 * Ajakava: kell 10-14 (hetkeseisuga)
 * Sidekanal: http://min.ee/SFD2015Tallinn
 * Esinejad: 
- * "The Story of how the U.S. Military Industrial Complex Open Sourced", presenter from U.S. (video recording) 
- * Why open-source software? (Alvatali esindaja)
- * Better ICT-education based on open-source software. (Alvatali esindaja)  
+ * "The Story of how the U.S. Military Industrial Complex Open Sourced", esineja USA-st [Mil-OSS](http://www.mil-oss.org/) kogukonnast (videosalvestus) 
+ * Miks vaba tarkvara? (Alvatali esindaja)
+ * [Parem IKT-haridus vaba tarkvara abil](https://github.com/ALVATAL/dokumendid). (Alvatali esindaja)  
 
 Ürituse lõpus paneeldiskussioon teemal "Kui vabad ja turvalised on avaliku sektori valikud aastal 2020"
 
