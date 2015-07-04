@@ -5,7 +5,7 @@
 * Esinejad: 
  * "The Story of how the U.S. Military Industrial Complex Open Sourced", presenter from U.S. (video recording) 
  * Why open-source software? (Alvatali esindaja)
- * Better ICT-education based on open-source software. (Alvatali esindaja)
+ * Better ICT-education based on open-source software. (Alvatali esindaja)  
 Ürituse lõpus paneeldiskussioon teemal "Kui vabad ja turvalised on avaliku sektori valikud aastal 2020"
 
 Info koguneb SFD (Software Freedom Day) wikisse. Otsida aastate kaupa:
