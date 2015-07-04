@@ -1,7 +1,7 @@
 * Koht: Aatriumi saal MKM'is (hetkel) kuhu mahub 100+ inimest
 * Eelarve: ?
 * Ajakava: kell 10-14 (hetkeseisuga)
-* Sidekanal: http://min.ee/SFD2015Tallinn
+* Sidekanal: http://min.ee/SFD2015Tallinn - ürituse ajal saab publik esitada küsimusi, mõtteid, ideid.
 * Esinejad: 
  * "The Story of how the U.S. Military Industrial Complex Open Sourced", esineja USA-st [Mil-OSS](http://www.mil-oss.org/) kogukonnast (videosalvestus) 
  * Miks vaba tarkvara? (Alvatali esindaja)
