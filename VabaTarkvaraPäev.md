@@ -7,15 +7,15 @@ Kõnetada kõigi jaoks mõistetava sõnumiga vaba ja avatud tarkvara olulisust t
 TODO:
  - orgunn:
   - päev kokku leppida (NV või mitte)
-  - LV kooskõlastus
-  - rääkida mõne noorpoliitikuga (kogemus selliste ürituste korraldamisel)
+  - LV kooskõlastus (Martin)
+  - rääkida mõne noorpoliitikuga (kogemus selliste ürituste korraldamisel) (Martin)
   - ITK jms hakkajaid noori kaasata
   - meeskonna nimekiri
   - *** läbi töötatud lihtne ja relevantne sõnum ***
  - varustus
-  - telk
-  - pink/pingid
-  - laud
+  - telk (Martin)
+  - pink/pingid (Martin)
+  - laud (Martin)
   - banner(id)
   - t-särgid meeskonnale
  - nänn (€€€!!!)
