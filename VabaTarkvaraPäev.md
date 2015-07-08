@@ -19,7 +19,8 @@ TODO:
   - banner(id)
   - t-särgid meeskonnale
  - nänn (€€€!!!)
-   - flaierid
+   - flaierid (Lauri, Märt?)
+   - kleepsud (Lauri)
    - ...
 
 
